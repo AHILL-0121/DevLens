@@ -1,46 +1,66 @@
-import './globals.css';
-import type { Metadata } from 'next';
-import { Inter } from 'next/font/google';
-import { SessionProvider } from './providers';
-import { Footer } from '@/components/Footer';
+import { getSiteUrl } from "@/lib/siteUrl";
+import "./globals.css";
+import type { Metadata, Viewport } from "next";
+import localFont from "next/font/local";
+import { SessionProvider } from "./providers";
+import { TopBar } from "@/components/TopBar";
+import { Footer } from "@/components/Footer";
 
-const inter = Inter({ subsets: ['latin'] });
+// Self-hosted (OFL) variable fonts: no build-time or runtime request to Google.
+const martian = localFont({
+  src: "./fonts/martian-mono-latin.woff2",
+  weight: "400 600",
+  variable: "--font-martian",
+  display: "swap",
+});
+const jb = localFont({
+  src: "./fonts/jetbrains-mono-latin.woff2",
+  weight: "400 600",
+  variable: "--font-jb",
+  display: "swap",
+});
+
+const siteUrl = getSiteUrl();
 
 export const metadata: Metadata = {
-  title: 'DevLens - AI GitHub Profile Analyzer',
-  description: 'Analyze your GitHub profile with AI to optimize your resume and career prospects',
+  metadataBase: new URL(siteUrl),
+  title: { default: "DevLens: your repos, read honestly", template: "%s | DevLens" },
+  description:
+    "Paste a GitHub username. DevLens reads public repositories, scores what it can measure, and ties every claim to the repo it came from.",
+  openGraph: { title: "DevLens: your repos, read honestly", siteName: "DevLens", type: "website" },
+  twitter: { card: "summary_large_image" },
 };
 
-export default function RootLayout({
-  children,
-}: {
-  children: React.ReactNode;
-}) {
+export const viewport: Viewport = {
+  themeColor: [
+    { media: "(prefers-color-scheme: light)", color: "#EEF3F5" },
+    { media: "(prefers-color-scheme: dark)", color: "#20110B" },
+  ],
+};
+
+// Runs before first paint: restores the saved theme and flags motion preference. No flash.
+const themeScript = `try{var t=localStorage.getItem('dl-theme');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t}catch(e){}
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches)document.documentElement.classList.add('motion');`;
+
+export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en">
-      <body className={`${inter.className} text-slate-900`}>
+    <html
+      lang="en"
+      data-theme="light"
+      className={`${martian.variable} ${jb.variable}`}
+      suppressHydrationWarning
+    >
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: themeScript }} />
+      </head>
+      <body>
+        <a className="skip" href="#main">
+          Skip to content
+        </a>
         <SessionProvider>
-          <div className="min-h-screen bg-gradient-to-br from-gray-50 via-white to-gray-100 relative overflow-hidden">
-            {/* Animated background elements */}
-            <div className="absolute inset-0 overflow-hidden">
-              <div className="absolute -top-40 -right-40 w-80 h-80 bg-gradient-to-br from-green-100/30 to-blue-100/30 rounded-full blur-3xl animate-pulse" />
-              <div className="absolute -bottom-40 -left-40 w-96 h-96 bg-gradient-to-tr from-blue-100/30 to-green-100/30 rounded-full blur-3xl animate-pulse" style={{animationDelay: '1s'}} />
-              <div className="absolute top-1/4 left-1/4 w-64 h-64 bg-gradient-to-br from-teal-100/20 to-blue-100/20 rounded-full blur-2xl animate-bounce" style={{animationDuration: '3s'}} />
-            </div>
-            
-            {/* Floating particles */}
-            <div className="absolute inset-0 pointer-events-none">
-              <div className="absolute top-20 left-20 w-2 h-2 bg-green-400/60 rounded-full animate-ping" style={{animationDelay: '0.5s'}} />
-              <div className="absolute top-40 right-32 w-1 h-1 bg-blue-400/60 rounded-full animate-ping" style={{animationDelay: '1.5s'}} />
-              <div className="absolute bottom-32 left-1/3 w-1.5 h-1.5 bg-teal-400/60 rounded-full animate-ping" style={{animationDelay: '2.5s'}} />
-              <div className="absolute top-1/2 right-20 w-1 h-1 bg-green-500/60 rounded-full animate-ping" style={{animationDelay: '3.5s'}} />
-            </div>
-            
-            <div className="relative z-10">
-              {children}
-              <Footer />
-            </div>
-          </div>
+          <TopBar />
+          {children}
+          <Footer />
         </SessionProvider>
       </body>
     </html>
