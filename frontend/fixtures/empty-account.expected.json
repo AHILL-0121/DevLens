@@ -1,0 +1,12 @@
+{
+ "expectedSkills": [],
+ "acceptableExtras": [],
+ "absentSkills": [
+  "javascript",
+  "python"
+ ],
+ "bestRole": null,
+ "expectedSeniority": [
+  "Insufficient evidence"
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "expectedSkills": [
+  "java",
+  "spring",
+  "kafka",
+  "docker"
+ ],
+ "acceptableExtras": [
+  "kotlin",
+  "postgresql",
+  "microservices",
+  "sql",
+  "rest-api",
+  "maven",
+  "shell",
+  "kubernetes",
+  "ci-cd",
+  "gradle",
+  "junit",
+  "testing"
+ ],
+ "absentSkills": [
+  "python",
+  "react",
+  "swift",
+  "rust"
+ ],
+ "bestRole": "backend",
+ "expectedSeniority": [
+  "Mid–Senior",
+  "Senior"
+ ]
+}

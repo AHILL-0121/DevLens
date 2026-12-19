@@ -1,0 +1,31 @@
+{
+ "expectedSkills": [
+  "go",
+  "docker",
+  "kubernetes",
+  "terraform",
+  "github-actions",
+  "helm",
+  "shell"
+ ],
+ "acceptableExtras": [
+  "ci-cd",
+  "prometheus",
+  "grafana",
+  "ansible",
+  "aws",
+  "linux",
+  "python",
+  "argocd"
+ ],
+ "absentSkills": [
+  "react",
+  "java",
+  "swift"
+ ],
+ "bestRole": "devops",
+ "expectedSeniority": [
+  "Mid–Senior",
+  "Senior"
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "expectedSkills": [
+  "python",
+  "django",
+  "postgresql",
+  "redis"
+ ],
+ "acceptableExtras": [
+  "docker",
+  "sql",
+  "flask",
+  "rest-api",
+  "html",
+  "css",
+  "shell",
+  "fastapi",
+  "javascript",
+  "nginx",
+  "linux"
+ ],
+ "absentSkills": [
+  "java",
+  "react",
+  "kubernetes"
+ ],
+ "bestRole": "backend"
+}

@@ -1,0 +1,30 @@
+{
+ "expectedSkills": [
+  "python",
+  "c",
+  "ctf",
+  "exploit-development",
+  "reverse-engineering",
+  "malware-analysis",
+  "owasp"
+ ],
+ "acceptableExtras": [
+  "assembly",
+  "java",
+  "osint",
+  "burp-suite",
+  "network-security",
+  "nmap",
+  "penetration-testing",
+  "shell",
+  "linux",
+  "cryptography"
+ ],
+ "absentSkills": [
+  "react",
+  "kubernetes",
+  "django",
+  "javascript"
+ ],
+ "bestRole": "security"
+}

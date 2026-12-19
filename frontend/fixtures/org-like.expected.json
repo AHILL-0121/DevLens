@@ -1,0 +1,29 @@
+{
+ "expectedSkills": [
+  "swift",
+  "kotlin",
+  "dart",
+  "react-native",
+  "android",
+  "ios",
+  "flutter",
+  "java"
+ ],
+ "acceptableExtras": [
+  "typescript",
+  "javascript",
+  "react",
+  "objective-c",
+  "jetpack-compose",
+  "swiftui",
+  "ci-cd",
+  "github-actions",
+  "css"
+ ],
+ "absentSkills": [
+  "django",
+  "kubernetes",
+  "python"
+ ],
+ "bestRole": "mobile"
+}

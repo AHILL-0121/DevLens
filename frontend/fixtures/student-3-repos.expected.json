@@ -1,0 +1,30 @@
+{
+ "expectedSkills": [
+  "java",
+  "python",
+  "javascript"
+ ],
+ "acceptableExtras": [
+  "html",
+  "css",
+  "jupyter",
+  "machine-learning",
+  "scikit-learn"
+ ],
+ "absentSkills": [
+  "react",
+  "kubernetes",
+  "rust",
+  "kotlin",
+  "c"
+ ],
+ "bestRole": "backend",
+ "acceptableRoles": [
+  "backend",
+  "data-ml"
+ ],
+ "expectedSeniority": [
+  "Junior",
+  "Junior–Mid"
+ ]
+}

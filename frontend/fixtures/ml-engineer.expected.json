@@ -1,0 +1,32 @@
+{
+ "expectedSkills": [
+  "python",
+  "pytorch",
+  "pandas",
+  "numpy",
+  "scikit-learn",
+  "jupyter",
+  "huggingface",
+  "machine-learning"
+ ],
+ "acceptableExtras": [
+  "nlp",
+  "deep-learning",
+  "computer-vision",
+  "opencv",
+  "xgboost",
+  "docker",
+  "fastapi",
+  "mlflow",
+  "sql",
+  "postgresql",
+  "data-analysis"
+ ],
+ "absentSkills": [
+  "javascript",
+  "react",
+  "java",
+  "kubernetes"
+ ],
+ "bestRole": "data-ml"
+}

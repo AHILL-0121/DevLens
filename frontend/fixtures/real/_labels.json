@@ -1,0 +1,24 @@
+{
+  "_note": "Hand-labelled by reading the recorded repo lists (names, primary languages, descriptions, topics) -- NOT copied from analyzer output. expectedSkills = skills the data clearly shows; acceptableExtras = defensible additions; absentSkills = skills the data gives no basis for. The engine currently misses some (e.g. React for gaearon, HTML for octocat): that is a real finding, so these numbers are lower than the synthetic set. No languages/root_files/manifests were fetched (unauthenticated quota), so the engine ran on primary-language fallback + topics + name/description text.",
+  "octocat": {
+    "expectedSkills": ["html", "css"],
+    "acceptableExtras": ["git"],
+    "absentSkills": ["python", "java", "react", "docker", "typescript"],
+    "expectedSeniority": ["Junior", "Junior–Mid"]
+  },
+  "torvalds": {
+    "expectedSkills": ["c"],
+    "acceptableExtras": ["linux", "embedded"],
+    "absentSkills": ["java", "python", "react", "docker", "javascript", "typescript", "kubernetes"]
+  },
+  "gaearon": {
+    "expectedSkills": ["javascript", "typescript", "react"],
+    "acceptableExtras": ["css", "kotlin", "redux", "webpack", "html", "nodejs", "jest"],
+    "absentSkills": ["java", "python", "docker", "kubernetes", "go", "rust"]
+  },
+  "sindresorhus": {
+    "expectedSkills": ["javascript", "typescript", "nodejs", "shell", "electron", "swift", "python"],
+    "acceptableExtras": ["git", "css", "llm", "html", "react", "vue", "github-actions"],
+    "absentSkills": ["java", "kubernetes", "go", "rust", "php", "ruby"]
+  }
+}

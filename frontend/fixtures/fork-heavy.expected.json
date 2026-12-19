@@ -1,0 +1,23 @@
+{
+ "expectedSkills": [
+  "javascript",
+  "nodejs",
+  "express",
+  "mongodb"
+ ],
+ "acceptableExtras": [
+  "rest-api"
+ ],
+ "absentSkills": [
+  "python",
+  "java",
+  "cpp",
+  "c",
+  "jupyter"
+ ],
+ "bestRole": "backend",
+ "expectedSeniority": [
+  "Junior",
+  "Junior–Mid"
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "expectedSkills": [
+  "javascript",
+  "typescript",
+  "react",
+  "nextjs",
+  "css",
+  "tailwind"
+ ],
+ "acceptableExtras": [
+  "html",
+  "d3",
+  "redux",
+  "jest",
+  "shell",
+  "lua",
+  "sass"
+ ],
+ "absentSkills": [
+  "java",
+  "python",
+  "kubernetes",
+  "vue",
+  "angular"
+ ],
+ "bestRole": "frontend",
+ "expectedSeniority": [
+  "Mid–Senior",
+  "Senior"
+ ]
+}

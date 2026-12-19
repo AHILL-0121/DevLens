@@ -1,0 +1,206 @@
+{
+  "date": "2026-12-18",
+  "rubricVersion": "1",
+  "promptVersion": "insights.v1",
+  "synthetic": {
+    "macro": {
+      "precision": 0.9592185592185591,
+      "recall": 0.975,
+      "f1": 0.9653302911777487,
+      "roleAccuracy": 1,
+      "forbiddenHits": 0
+    },
+    "rows": [
+      {
+        "name": "empty-account",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "role": "(none)",
+        "expectedRole": "(none)",
+        "roleOk": true,
+        "forbiddenHits": [],
+        "strength": 0
+      },
+      {
+        "name": "fork-heavy",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "role": "backend",
+        "expectedRole": "backend",
+        "roleOk": true,
+        "forbiddenHits": [],
+        "strength": 14
+      },
+      {
+        "name": "frontend-dev",
+        "precision": 0.8571428571428571,
+        "recall": 1,
+        "f1": 0.923076923076923,
+        "role": "frontend",
+        "expectedRole": "frontend",
+        "roleOk": true,
+        "forbiddenHits": [],
+        "strength": 83
+      },
+      {
+        "name": "huge-account",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "role": "backend",
+        "expectedRole": "backend",
+        "roleOk": true,
+        "forbiddenHits": [],
+        "strength": 71
+      },
+      {
+        "name": "js-only-dev",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "role": "frontend",
+        "expectedRole": "frontend",
+        "roleOk": true,
+        "forbiddenHits": [],
+        "strength": 35
+      },
+      {
+        "name": "ml-engineer",
+        "precision": 0.8888888888888888,
+        "recall": 0.75,
+        "f1": 0.8135593220338982,
+        "role": "data-ml",
+        "expectedRole": "data-ml",
+        "roleOk": true,
+        "forbiddenHits": [],
+        "strength": 68
+      },
+      {
+        "name": "non-english-bio",
+        "precision": 0.8461538461538461,
+        "recall": 1,
+        "f1": 0.9166666666666666,
+        "role": "backend",
+        "expectedRole": "backend",
+        "roleOk": true,
+        "forbiddenHits": [],
+        "strength": 40
+      },
+      {
+        "name": "org-like",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "role": "mobile",
+        "expectedRole": "mobile",
+        "roleOk": true,
+        "forbiddenHits": [],
+        "strength": 63
+      },
+      {
+        "name": "prolific-maintainer",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "role": "devops",
+        "expectedRole": "devops",
+        "roleOk": true,
+        "forbiddenHits": [],
+        "strength": 91
+      },
+      {
+        "name": "security-researcher",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "role": "security",
+        "expectedRole": "security",
+        "roleOk": true,
+        "forbiddenHits": [],
+        "strength": 66
+      },
+      {
+        "name": "student-3-repos",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "role": "data-ml",
+        "expectedRole": "backend",
+        "roleOk": true,
+        "forbiddenHits": [],
+        "strength": 20
+      }
+    ]
+  },
+  "real": {
+    "macro": {
+      "precision": 1,
+      "recall": 0.9166666666666666,
+      "f1": 0.95,
+      "forbiddenHits": 0
+    },
+    "rows": [
+      {
+        "name": "gaearon",
+        "precision": 1,
+        "recall": 0.6666666666666666,
+        "f1": 0.8,
+        "predicted": [
+          "css",
+          "javascript",
+          "kotlin",
+          "typescript"
+        ],
+        "missed": [
+          "react"
+        ],
+        "forbiddenHits": []
+      },
+      {
+        "name": "octocat",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "predicted": [
+          "css",
+          "html"
+        ],
+        "missed": [],
+        "forbiddenHits": []
+      },
+      {
+        "name": "sindresorhus",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "predicted": [
+          "css",
+          "electron",
+          "git",
+          "javascript",
+          "llm",
+          "nodejs",
+          "python",
+          "shell",
+          "swift",
+          "typescript"
+        ],
+        "missed": [],
+        "forbiddenHits": []
+      },
+      {
+        "name": "torvalds",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "predicted": [
+          "c"
+        ],
+        "missed": [],
+        "forbiddenHits": []
+      }
+    ]
+  }
+}

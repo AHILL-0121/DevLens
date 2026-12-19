@@ -1,0 +1,24 @@
+{
+ "expectedSkills": [
+  "javascript",
+  "react",
+  "nextjs",
+  "nodejs"
+ ],
+ "acceptableExtras": [
+  "css",
+  "html",
+  "websocket"
+ ],
+ "absentSkills": [
+  "java",
+  "c",
+  "cpp",
+  "r",
+  "vue",
+  "express",
+  "angular",
+  "go"
+ ],
+ "bestRole": "frontend"
+}
