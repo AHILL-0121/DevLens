@@ -1,5 +1,12 @@
 # Dependencies
 node_modules/
+/plan
+*.md
+!README.md
+!CONTRIBUTING.md
+
+!docs/
+!docs/**
 
 # Environment variables
 .env
@@ -36,3 +43,10 @@ Thumbs.db
 # Misc
 .vercel
 *.pem
+
+# Test and tooling output
+playwright-report/
+test-results/
+frontend/evals/results/latest.json
+evals/results/latest.json
+.lighthouseci/

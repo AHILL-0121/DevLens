@@ -1,74 +1,27 @@
 /** @type {import('tailwindcss').Config} */
+// Tokens live as CSS variables in app/globals.css (light + [data-theme="dark"]).
+// This maps them into Tailwind so utilities and the design system cannot drift apart.
 module.exports = {
-  content: [
-    './pages/**/*.{js,ts,jsx,tsx,mdx}',
-    './components/**/*.{js,ts,jsx,tsx,mdx}',
-    './app/**/*.{js,ts,jsx,tsx,mdx}',
-  ],
+  content: ["./components/**/*.{js,ts,jsx,tsx,mdx}", "./app/**/*.{js,ts,jsx,tsx,mdx}"],
+  darkMode: ["selector", '[data-theme="dark"]'],
   theme: {
     extend: {
       colors: {
-        // Light theme color palette with purple/pink accents
-        primary: {
-          50: '#faf5ff',
-          100: '#f3e8ff',
-          200: '#e9d5ff',
-          300: '#d8b4fe',
-          400: '#c084fc',
-          500: '#a855f7',
-          600: '#9333ea',
-          700: '#7c3aed',
-          800: '#6b21a8',
-          900: '#581c87',
-        },
-        accent: {
-          50: '#fdf2f8',
-          100: '#fce7f3',
-          200: '#fbcfe8',
-          300: '#f9a8d4',
-          400: '#f472b6',
-          500: '#ec4899',
-          600: '#db2777',
-          700: '#be185d',
-          800: '#9d174d',
-          900: '#831843',
-        }
+        bg: "var(--bg)",
+        surface: "var(--surface)",
+        ink: { DEFAULT: "var(--ink)", 2: "var(--ink-2)", 3: "var(--ink-3)" },
+        line: { DEFAULT: "var(--line)", strong: "var(--line-strong)" },
+        accent: { DEFAULT: "var(--turq)", text: "var(--accent-text)", soft: "var(--accent-soft)" },
+        cocoa: "#2B1710",
+        fog: "#DCE6EA",
+        turq: "#19D3C5",
       },
-      backdropBlur: {
-        xs: '2px',
+      fontFamily: {
+        display: ["var(--font-martian)", "ui-monospace", "monospace"],
+        mono: ["var(--font-jb)", "ui-monospace", "monospace"],
       },
-      animation: {
-        'float': 'float 6s ease-in-out infinite',
-        'glow': 'glow 2s ease-in-out infinite',
-        'slideInUp': 'slideInUp 0.6s ease-out',
-        'bounce-slow': 'bounce 3s infinite',
-        'pulse-slow': 'pulse 3s infinite',
-      },
-      keyframes: {
-        float: {
-          '0%, 100%': { transform: 'translateY(0px) rotate(0deg)' },
-          '50%': { transform: 'translateY(-20px) rotate(180deg)' },
-        },
-        glow: {
-          '0%, 100%': { opacity: '0.5' },
-          '50%': { opacity: '1' },
-        },
-        slideInUp: {
-          from: {
-            opacity: '0',
-            transform: 'translateY(30px)',
-          },
-          to: {
-            opacity: '1',
-            transform: 'translateY(0)',
-          },
-        },
-      },
-      boxShadow: {
-        'glass': '0 8px 32px 0 rgba(31, 38, 135, 0.37)',
-        'glass-lg': '0 25px 50px -12px rgba(0, 0, 0, 0.25)',
-      },
+      borderRadius: { DEFAULT: "10px" },
     },
   },
   plugins: [],
-}
+};

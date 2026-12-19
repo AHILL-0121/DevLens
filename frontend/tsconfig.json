@@ -24,6 +24,14 @@
       "@/*": ["./*"]
     }
   },
-  "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts"],
+  "include": [
+    "next-env.d.ts",
+    "**/*.ts",
+    "**/*.tsx",
+    ".next/types/**/*.ts",
+    ".next-persist/types/**/*.ts",
+    ".next-ui/types/**/*.ts",
+    ".next-eng/types/**/*.ts"
+  ],
   "exclude": ["node_modules"]
 }

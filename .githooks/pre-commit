@@ -1,0 +1,27 @@
+#!/bin/sh
+# Plain-shell lint-staged equivalent. Enable with: git config core.hooksPath .githooks
+# Set DEVLENS_HOOK_TYPECHECK=1 to also run the typecheck.
+set -e
+ROOT=$(git rev-parse --show-toplevel)
+cd "$ROOT/frontend"
+
+STAGED=$(git diff --cached --name-only --diff-filter=ACMR -- frontend | sed 's#^frontend/##')
+[ -z "$STAGED" ] && exit 0
+
+CODE=$(echo "$STAGED" | grep -E '\.(ts|tsx|js|jsx|mjs)$' || true)
+FMT=$(echo "$STAGED" | grep -E '\.(ts|tsx|js|jsx|mjs|json|css|yml|yaml)$' || true)
+
+if [ -n "$FMT" ]; then
+  echo "pre-commit: prettier --check"
+  # shellcheck disable=SC2086
+  npx --no-install prettier --check --ignore-unknown $FMT
+fi
+if [ -n "$CODE" ]; then
+  echo "pre-commit: eslint"
+  # shellcheck disable=SC2086
+  npx --no-install eslint --max-warnings=0 $CODE
+fi
+if [ "${DEVLENS_HOOK_TYPECHECK:-0}" = "1" ]; then
+  echo "pre-commit: tsc --noEmit"
+  npx --no-install tsc --noEmit
+fi
