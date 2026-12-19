@@ -1,0 +1,65 @@
+{
+  "id": "frontend",
+  "name": "Frontend Engineer",
+  "description": "Builds user interfaces for the web.",
+  "must": [
+    {
+      "skills": ["javascript", "typescript"],
+      "weight": 3
+    },
+    {
+      "skills": ["react", "vue", "angular", "svelte", "nextjs"],
+      "weight": 4
+    },
+    {
+      "skill": "html",
+      "weight": 1
+    },
+    {
+      "skills": ["css", "tailwind", "sass", "bootstrap"],
+      "weight": 1
+    },
+    {
+      "skill": "git",
+      "weight": 1
+    }
+  ],
+  "nice": [
+    {
+      "skill": "typescript",
+      "weight": 2
+    },
+    {
+      "skill": "nextjs",
+      "weight": 1.5
+    },
+    {
+      "skill": "testing",
+      "weight": 1
+    },
+    {
+      "skill": "graphql",
+      "weight": 1
+    },
+    {
+      "skill": "webpack",
+      "weight": 1
+    },
+    {
+      "skill": "vite",
+      "weight": 1
+    },
+    {
+      "skill": "redux",
+      "weight": 1
+    },
+    {
+      "skill": "nodejs",
+      "weight": 1
+    },
+    {
+      "skill": "d3",
+      "weight": 1
+    }
+  ]
+}

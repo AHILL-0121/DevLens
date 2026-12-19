@@ -1,0 +1,61 @@
+{
+  "id": "data-ml",
+  "name": "Data / ML Engineer",
+  "description": "Builds models, data pipelines and analyses.",
+  "must": [
+    {
+      "skill": "python",
+      "weight": 3
+    },
+    {
+      "skills": ["pytorch", "tensorflow", "keras", "scikit-learn", "xgboost", "huggingface"],
+      "weight": 3
+    },
+    {
+      "skills": ["pandas", "numpy"],
+      "weight": 2
+    },
+    {
+      "skills": ["machine-learning", "deep-learning", "nlp", "computer-vision", "llm", "data-analysis"],
+      "weight": 2
+    },
+    {
+      "skill": "jupyter",
+      "weight": 1
+    }
+  ],
+  "nice": [
+    {
+      "skill": "sql",
+      "weight": 1.5
+    },
+    {
+      "skill": "docker",
+      "weight": 1
+    },
+    {
+      "skill": "mlflow",
+      "weight": 1
+    },
+    {
+      "skill": "spark",
+      "weight": 1
+    },
+    {
+      "skill": "airflow",
+      "weight": 1
+    },
+    {
+      "skill": "aws",
+      "weight": 1
+    },
+    {
+      "skill": "git",
+      "weight": 1
+    },
+    {
+      "skill": "huggingface",
+      "weight": 1
+    }
+  ]
+}

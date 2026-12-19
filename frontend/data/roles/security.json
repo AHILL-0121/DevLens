@@ -1,0 +1,63 @@
+{
+  "id": "security",
+  "name": "Security Engineer",
+  "description": "Finds and fixes vulnerabilities; defends systems.",
+  "must": [
+    {
+      "skills": [
+        "penetration-testing",
+        "owasp",
+        "exploit-development",
+        "ctf",
+        "malware-analysis",
+        "reverse-engineering",
+        "siem",
+        "forensics",
+        "cryptography"
+      ],
+      "weight": 3
+    },
+    {
+      "skills": ["python", "c", "cpp", "go", "rust", "assembly"],
+      "weight": 2
+    },
+    {
+      "skills": ["network-security", "nmap", "wireshark", "burp-suite", "metasploit"],
+      "weight": 2
+    },
+    {
+      "skill": "linux",
+      "weight": 1
+    }
+  ],
+  "nice": [
+    {
+      "skill": "cryptography",
+      "weight": 1.5
+    },
+    {
+      "skill": "kali-linux",
+      "weight": 1
+    },
+    {
+      "skill": "shell",
+      "weight": 1
+    },
+    {
+      "skill": "reverse-engineering",
+      "weight": 1
+    },
+    {
+      "skill": "osint",
+      "weight": 1
+    },
+    {
+      "skill": "docker",
+      "weight": 1
+    },
+    {
+      "skill": "git",
+      "weight": 1
+    }
+  ]
+}

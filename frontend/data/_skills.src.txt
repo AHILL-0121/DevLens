@@ -1,0 +1,165 @@
+# id|Name|category|aliases (! = unsafe in free text)|related|parents|packages
+javascript|JavaScript|language|js,ecmascript,es6,vanilla js|typescript,nodejs||
+typescript|TypeScript|language|ts|javascript|javascript|typescript
+python|Python|language|py,python3|||
+java|Java|language|jdk,jvm|kotlin,scala,csharp||
+kotlin|Kotlin|language|kt|java,android||
+c|C|language|c language,c programming,!c|cpp,rust||
+cpp|C++|language|cpp,cplusplus,c plus plus|c,rust||
+csharp|C#|language|c#,c sharp,csharp|java,dotnet||
+go|Go|language|golang,!go|rust,python||
+rust|Rust|language|rustlang|c,cpp,go||
+ruby|Ruby|language|rb|python||
+php|PHP|language||javascript||
+swift|Swift|language|!swift|kotlin,objective-c||
+objective-c|Objective-C|language|objc,objective c|swift||
+dart|Dart|language||kotlin,swift||
+scala|Scala|language||java,kotlin,spark||
+r|R|language|rlang,r programming,rstats,r language,!r|python,julia||
+julia|Julia|language|julialang,!julia|python,r||
+matlab|MATLAB|language||python,r||
+lua|Lua|language||||
+perl|Perl|language||||
+haskell|Haskell|language||ocaml||
+ocaml|OCaml|language||haskell||
+elixir|Elixir|language||ruby||
+clojure|Clojure|language||||
+groovy|Groovy|language||||
+zig|Zig|language||c,rust||
+shell|Shell/Bash|language|bash,zsh,shell scripting,sh,batchfile,!shell|powershell,linux||
+powershell|PowerShell|language|pwsh|shell||
+assembly|Assembly|language|asm,nasm,x86 assembly|c,reverse-engineering||
+solidity|Solidity|language||web3||
+sql|SQL|language|tsql,plpgsql,pl/pgsql,plsql|postgresql,mysql||
+html|HTML|language|html5|css||
+css|CSS|language|css3|||
+sass|Sass|language|scss,!less|css|css|sass
+react|React|frontend|reactjs,react.js,!react|nextjs,vue,angular,svelte|javascript|react,react-dom
+nextjs|Next.js|frontend|next.js,next-js,!next|react,nuxt|react|next
+vue|Vue.js|frontend|vuejs,vue.js,vue 3|react,angular,svelte|javascript|vue
+nuxt|Nuxt|frontend|nuxt.js,nuxtjs|nextjs|vue|nuxt
+angular|Angular|frontend|angularjs,angular.js|react,vue|typescript|@angular/core
+svelte|Svelte|frontend|sveltekit|react,vue|javascript|svelte
+redux|Redux|frontend|redux toolkit,!rtk|react|react|redux,@reduxjs/toolkit
+tailwind|Tailwind CSS|frontend|tailwindcss,tailwind css|bootstrap|css|tailwindcss
+bootstrap|Bootstrap|frontend||tailwind|css|bootstrap
+webpack|Webpack|frontend|||javascript|webpack
+vite|Vite|frontend|||javascript|vite
+threejs|Three.js|frontend|three.js,webgl|||three
+d3|D3.js|frontend|d3.js,data visualization|||d3
+jquery|jQuery|frontend|||javascript|jquery
+gatsby|Gatsby|frontend|||react|gatsby
+remix|Remix|frontend|!remix||react|@remix-run/react
+astro|Astro|frontend|!astro|||astro
+electron|Electron|frontend|electronjs|||electron
+webassembly|WebAssembly|frontend|wasm|rust,cpp||
+graphql|GraphQL|backend|!apollo|||graphql,apollo-server
+nodejs|Node.js|backend|node.js,node,node js,!node|javascript,express||
+express|Express.js|backend|expressjs,express.js,!express||nodejs|express
+nestjs|NestJS|backend|nest.js|express|nodejs|@nestjs/core
+django|Django|backend|django rest framework,!drf||python|django,djangorestframework
+flask|Flask|backend|||python|flask
+fastapi|FastAPI|backend|||python|fastapi
+spring|Spring Boot|backend|spring boot,spring framework,spring-boot,!spring||java|spring-boot*,spring-core,spring-web*
+rails|Ruby on Rails|backend|ruby on rails,rails|ruby|ruby|rails
+laravel|Laravel|backend|||php|laravel/framework
+dotnet|.NET|backend|asp.net,asp.net core,dotnet,.net core|csharp|csharp|
+gin|Gin|backend|gin-gonic|go|go|github.com/gin-gonic/gin
+grpc|gRPC|backend|protobuf,protocol buffers|||grpc,grpcio,google.golang.org/grpc,@grpc/grpc-js
+rest-api|REST API|backend|restful,rest api,rest apis,restful api|graphql||
+microservices|Microservices|backend|microservice|kubernetes,docker||
+kafka|Apache Kafka|backend|kafka|rabbitmq||kafkajs,kafka-python,confluent-kafka
+rabbitmq|RabbitMQ|backend|amqp|kafka||amqplib,pika
+websocket|WebSockets|backend|websockets,socket.io|||socket.io,ws
+postgresql|PostgreSQL|database|postgres,psql|mysql,sql||pg,psycopg2,psycopg2-binary,asyncpg,psycopg
+mysql|MySQL|database|mariadb|postgresql,sql||mysql,mysql2,mysqlclient
+mongodb|MongoDB|database|mongo,mongoose|||mongodb,mongoose,pymongo
+redis|Redis|database||||redis,ioredis,redis-py
+sqlite|SQLite|database|sqlite3|sql||sqlite3,better-sqlite3
+elasticsearch|Elasticsearch|database|opensearch,!elk|||elasticsearch,@elastic/elasticsearch
+dynamodb|DynamoDB|database||aws,mongodb||
+neo4j|Neo4j|database|graph database|||neo4j,neo4j-driver
+prisma|Prisma|database|prisma orm|postgresql||prisma,@prisma/client
+sqlalchemy|SQLAlchemy|database|||python|sqlalchemy
+supabase|Supabase|database||postgresql||@supabase/supabase-js,supabase
+firebase|Firebase|database|firestore|||firebase,firebase-admin
+docker|Docker|devops|dockerfile,docker-compose,docker compose,!containers,containerization|kubernetes||
+kubernetes|Kubernetes|devops|k8s,kubectl|docker,helm||@kubernetes/client-node,kubernetes
+helm|Helm|devops|helm charts||kubernetes|
+terraform|Terraform|devops|hcl,infrastructure as code,!iac|ansible,aws||
+ansible|Ansible|devops||terraform||ansible
+github-actions|GitHub Actions|devops|gh actions,github workflows||ci-cd|
+jenkins|Jenkins|devops|jenkinsfile||ci-cd|
+ci-cd|CI/CD|devops|cicd,ci/cd,continuous integration,continuous delivery,gitlab ci,circleci|github-actions,jenkins||
+argocd|Argo CD|devops|argo cd,gitops||kubernetes|
+linux|Linux|devops|ubuntu,debian,sysadmin|shell||
+nginx|Nginx|devops||||
+prometheus|Prometheus|devops||grafana||prom-client,prometheus-client
+grafana|Grafana|devops|!observability,!monitoring|prometheus||
+aws|AWS|cloud|amazon web services,ec2,!lambda,!s3,cloudformation|gcp,azure||boto3,aws-sdk,@aws-sdk/*
+gcp|Google Cloud|cloud|google cloud,gcp,bigquery|aws,azure||google-cloud-*
+azure|Microsoft Azure|cloud|azure|aws,gcp||azure-*,@azure/*
+vercel|Vercel|cloud||nextjs||
+cloudflare|Cloudflare|cloud|cloudflare workers|||wrangler
+serverless|Serverless|cloud||aws||serverless
+pytorch|PyTorch|ml|torch,pytorch lightning|tensorflow,deep-learning|python|torch,torchvision,pytorch-lightning
+tensorflow|TensorFlow|ml|!tf,tensorflow.js|pytorch,keras|python|tensorflow,tensorflow-gpu,@tensorflow/tfjs
+keras|Keras|ml|||tensorflow|keras
+scikit-learn|scikit-learn|ml|sklearn,scikit learn|pandas,machine-learning|python|scikit-learn,sklearn
+pandas|pandas|data||numpy|python|pandas
+numpy|NumPy|data||pandas|python|numpy
+jupyter|Jupyter|data|jupyter notebook,ipynb,notebooks||python|jupyter,notebook,jupyterlab,ipykernel
+huggingface|Hugging Face|ml|transformers,hugging face,huggingface|llm,nlp|python|transformers,datasets,huggingface-hub
+opencv|OpenCV|ml|opencv-python|computer-vision||opencv-python,opencv-python-headless,opencv4nodejs
+machine-learning|Machine Learning|ml|ml,machine learning,supervised learning|deep-learning,scikit-learn||
+deep-learning|Deep Learning|ml|neural networks,neural network,!cnn,deeplearning|machine-learning,pytorch||
+nlp|NLP|ml|natural language processing,text classification,sentiment analysis|llm,huggingface||nltk,spacy
+computer-vision|Computer Vision|ml|image classification,object detection,image segmentation|opencv,deep-learning||
+llm|LLM|ml|llms,large language model,large language models,rag,retrieval augmented generation,chatgpt,openai api,!gpt|nlp,langchain||openai,anthropic
+langchain|LangChain|ml|langgraph,llamaindex|llm|python|langchain,llama-index
+mlflow|MLflow|ml|mlops|||mlflow
+xgboost|XGBoost|ml|lightgbm,gradient boosting|scikit-learn|python|xgboost,lightgbm
+spark|Apache Spark|data|pyspark|scala,airflow||pyspark
+airflow|Apache Airflow|data|||python|apache-airflow
+dbt|dbt|data|||sql|dbt-core
+data-analysis|Data Analysis|data|data analytics,!eda,data science|pandas,sql||
+penetration-testing|Penetration Testing|security|pentest,pentesting,pen testing,red team,redteam,ethical hacking,!hacking|owasp,metasploit||
+cryptography|Cryptography|security|crypto algorithms,encryption,!aes,!rsa,!tls|||cryptography,pycryptodome
+ctf|CTF|security|capture the flag,ctf-writeups,hackthebox,tryhackme|penetration-testing||
+reverse-engineering|Reverse Engineering|security|reversing,disassembly,ghidra,ida pro,decompiler|assembly,malware-analysis||
+malware-analysis|Malware Analysis|security|malware,yara|reverse-engineering||
+owasp|OWASP|security|owasp top 10,xss,sql injection,csrf,web security,web-security|penetration-testing||
+exploit-development|Exploit Development|security|exploit,exploits,cve,buffer overflow,fuzzing,vulnerability research|reverse-engineering||
+network-security|Network Security|security|firewall,!ids,!ips,vpn,packet analysis,network scanning|nmap,wireshark||scapy
+nmap|Nmap|security||wireshark||python-nmap
+wireshark|Wireshark|security|tshark,pcap|nmap||
+metasploit|Metasploit|security||penetration-testing||
+burp-suite|Burp Suite|security|burpsuite,burp|owasp||
+kali-linux|Kali Linux|security|kali|penetration-testing,linux||
+siem|SIEM|security|splunk,!soc,threat hunting,incident response,blue team,security operations|forensics||
+forensics|Digital Forensics|security|dfir,digital forensics,memory forensics|siem||
+osint|OSINT|security|open source intelligence|||
+android|Android|mobile|android sdk,android studio,jetpack|kotlin,java||
+ios|iOS|mobile|ios development,xcode,cocoa touch|swift||
+react-native|React Native|mobile|expo|react,flutter|react|react-native,expo
+flutter|Flutter|mobile||react-native|dart|
+swiftui|SwiftUI|mobile|uikit|ios|swift|
+jetpack-compose|Jetpack Compose|mobile|||kotlin|
+unity|Unity|game|unity3d,unity engine|csharp||
+unreal|Unreal Engine|game|unreal engine,ue5,ue4|cpp||
+godot|Godot|game|gdscript|||
+game-development|Game Development|game|gamedev,game dev,game engine|unity,unreal||pygame
+jest|Jest|testing|vitest|||jest,vitest
+pytest|pytest|testing|unittest||python|pytest
+cypress|Cypress|testing|||javascript|cypress
+playwright|Playwright|testing||||playwright,@playwright/test
+selenium|Selenium|testing|webdriver|||selenium
+junit|JUnit|testing|mockito||java|
+testing|Testing|testing|unit testing,unit tests,tdd,integration tests,e2e,end-to-end testing|jest,pytest||
+git|Git|tool|version control|||
+cmake|CMake|tool|makefile,!make|cpp,c||
+maven|Maven|tool||gradle|java|
+gradle|Gradle|tool||maven||
+web3|Web3|web3|ethereum,blockchain,smart contracts,smart contract,defi,hardhat,ethers|solidity||web3,ethers,hardhat
+embedded|Embedded Systems|embedded|arduino,esp32,raspberry pi,raspberry-pi,microcontroller,stm32,firmware,iot|c,cpp||
+dsa|Data Structures & Algorithms|concept|leetcode,algorithms,data structures,competitive programming,data-structures,codeforces|||

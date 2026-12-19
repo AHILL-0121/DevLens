@@ -1,160 +1,155 @@
-import { RoleAnalysis, RoleMatch } from "@/types/profile";
+/**
+ * Role matching: roles are DATA (data/roles/*.json), scoring is deterministic and driven by the
+ * skill model. No substring matching anywhere (fixes C-01 / C-02).
+ *
+ * Requirement = a single taxonomy id or an any-of group (`skills`), with a weight.
+ * Score = 100 * (0.75 * weighted must credit + 0.25 * weighted nice credit).
+ * Credit per requirement = best credit over its skills; held proficiency 1..4 -> 0.4/0.75/1/1,
+ * adjacent skills give a capped partial credit (<= 0.3) and are reported as "adjacent".
+ */
+import backend from "@/data/roles/backend.json";
+import frontend from "@/data/roles/frontend.json";
+import dataMl from "@/data/roles/data-ml.json";
+import devops from "@/data/roles/devops.json";
+import security from "@/data/roles/security.json";
+import mobile from "@/data/roles/mobile.json";
+import type {
+  RoleAnalysis,
+  RoleDefinition,
+  RoleMatch,
+  RoleRequirementDef,
+  RoleRequirementResult,
+  SkillEntry,
+  SkillModel,
+} from "@/types/profile";
+import { getTaxonomySkill, heldSkills, skillCredit, skillModelFromNames } from "@/lib/skillModel";
 
-// Define skill requirements for different roles
-const ROLE_SKILLS = {
-  SDE: {
-    core: ["JavaScript", "TypeScript", "Python", "Java", "C++", "Go", "Rust"],
-    frameworks: ["React", "Vue.js", "Angular", "Next.js", "Node.js", "Express.js", "Django", "Flask", "Spring"],
-    databases: ["MongoDB", "PostgreSQL", "MySQL", "Redis"],
-    tools: ["Git", "Docker", "Kubernetes", "AWS", "Jenkins"],
-    concepts: ["API", "REST", "Microservices", "CI/CD"]
-  },
-  AI: {
-    core: ["Python", "R", "Julia", "MATLAB"],
-    frameworks: ["TensorFlow", "PyTorch", "Keras", "Scikit-learn", "Pandas", "NumPy"],
-    specialized: ["Computer Vision", "NLP", "Deep Learning", "Machine Learning", "OpenCV"],
-    tools: ["Jupyter", "Anaconda", "MLflow", "Kubeflow"],
-    cloud: ["AWS SageMaker", "Google AI Platform", "Azure ML"]
-  },
-  Cybersecurity: {
-    core: ["Python", "C", "C++", "Assembly", "PowerShell", "Bash"],
-    networking: ["TCP/IP", "DNS", "HTTP/HTTPS", "VPN", "Firewall"],
-    tools: ["Wireshark", "Nmap", "Metasploit", "Kali Linux", "Burp Suite"],
-    concepts: ["Cryptography", "Penetration Testing", "SIEM", "IDS/IPS", "Forensics"],
-    compliance: ["OWASP", "ISO 27001", "GDPR", "SOC", "PCI DSS"]
+export const ROLES: RoleDefinition[] = [
+  backend,
+  frontend,
+  dataMl,
+  devops,
+  security,
+  mobile,
+] as RoleDefinition[];
+
+export function getRole(id: string): RoleDefinition | undefined {
+  return ROLES.find((r) => r.id === id);
+}
+
+const MUST_SHARE = 0.75;
+
+function evalRequirement(
+  def: RoleRequirementDef,
+  level: "must" | "nice",
+  index: Map<string, SkillEntry>,
+): RoleRequirementResult {
+  const ids = def.skills ?? (def.skill ? [def.skill] : []);
+  let best: { credit: number; status: "have" | "adjacent" | "gap"; entry?: SkillEntry } = {
+    credit: 0,
+    status: "gap",
+  };
+  for (const id of ids) {
+    const entry = index.get(id);
+    const c = skillCredit(entry);
+    // prefer higher credit; on ties prefer "have" over "adjacent"
+    if (
+      c.credit > best.credit ||
+      (c.credit === best.credit && c.status === "have" && best.status !== "have")
+    ) {
+      best = { ...c, entry };
+    }
   }
-};
-
-const SKILL_WEIGHTS = {
-  core: 3,
-  frameworks: 2,
-  specialized: 2.5,
-  networking: 2,
-  databases: 1.5,
-  tools: 1,
-  concepts: 1.5,
-  cloud: 2,
-  compliance: 1.5
-};
-
-export function matchRoles(techStack: string[], topLanguages: string[]): RoleAnalysis {
-  const allSkills = [...new Set([...techStack, ...topLanguages])];
-  
-  const results: RoleAnalysis = {
-    SDE: calculateRoleMatch("SDE", allSkills),
-    AI: calculateRoleMatch("AI", allSkills),
-    Cybersecurity: calculateRoleMatch("Cybersecurity", allSkills)
-  };
-
-  return results;
-}
-
-function calculateRoleMatch(role: keyof typeof ROLE_SKILLS, userSkills: string[]): RoleMatch {
-  const roleSkills = ROLE_SKILLS[role];
-  const matched: string[] = [];
-  const missing: string[] = [];
-  let weightedScore = 0;
-  let maxPossibleScore = 0;
-
-  // Normalize user skills for better matching
-  const normalizedUserSkills = userSkills.map(skill => normalizeSkill(skill));
-
-  // Check each skill category
-  Object.entries(roleSkills).forEach(([category, skills]) => {
-    const weight = SKILL_WEIGHTS[category as keyof typeof SKILL_WEIGHTS];
-    
-    skills.forEach(skill => {
-      const normalizedSkill = normalizeSkill(skill);
-      maxPossibleScore += weight;
-      
-      if (normalizedUserSkills.some(userSkill => 
-        userSkill.includes(normalizedSkill) || normalizedSkill.includes(userSkill)
-      )) {
-        matched.push(skill);
-        weightedScore += weight;
-      } else {
-        missing.push(skill);
-      }
-    });
-  });
-
-  const matchPercentage = maxPossibleScore > 0 ? Math.round((weightedScore / maxPossibleScore) * 100) : 0;
-  
-  // Calculate overall score (0-100) taking into account skill diversity and depth
-  const diversityBonus = Math.min(matched.length * 2, 20); // Bonus for skill diversity
-  const score = Math.min(matchPercentage + diversityBonus, 100);
-
+  const label =
+    ids.length === 1
+      ? (getTaxonomySkill(ids[0])?.name ?? ids[0])
+      : ids
+          .map((i) => getTaxonomySkill(i)?.name ?? i)
+          .slice(0, 4)
+          .join(" / ") + (ids.length > 4 ? " / …" : "");
   return {
-    role,
-    matchPercentage,
-    missing: missing.slice(0, 10), // Limit to top 10 missing skills
-    matched,
-    score
+    label,
+    skillIds: ids,
+    level,
+    weight: def.weight,
+    credit: best.credit,
+    status: best.status,
+    matchedSkill: best.entry?.name,
+    proficiency: best.entry && best.entry.kind !== "adjacent" ? best.entry.proficiency : undefined,
   };
 }
 
-function normalizeSkill(skill: string): string {
-  return skill
-    .toLowerCase()
-    .replace(/[^\w\s]/g, '') // Remove special characters
-    .replace(/\s+/g, '') // Remove spaces
-    .replace(/(js|javascript)/, 'javascript')
-    .replace(/(ts|typescript)/, 'typescript')
-    .replace(/(py|python)/, 'python')
-    .replace(/(cpp|c\+\+)/, 'cpp')
-    .replace(/nodejs/, 'node')
-    .replace(/reactjs/, 'react')
-    .replace(/vuejs/, 'vue')
-    .replace(/nextjs/, 'next')
-    .replace(/tensorflow/, 'tensorflow')
-    .replace(/pytorch/, 'pytorch');
+export function scoreRole(role: RoleDefinition, model: SkillModel): RoleMatch {
+  const index = new Map(model.skills.map((s) => [s.id, s] as const));
+  const must = role.must.map((d) => evalRequirement(d, "must", index));
+  const nice = role.nice.map((d) => evalRequirement(d, "nice", index));
+  const wsum = (l: RoleRequirementResult[]) => l.reduce((a, r) => a + r.weight, 0) || 1;
+  const csum = (l: RoleRequirementResult[]) => l.reduce((a, r) => a + r.weight * r.credit, 0);
+  const raw = 100 * (MUST_SHARE * (csum(must) / wsum(must)) + (1 - MUST_SHARE) * (csum(nice) / wsum(nice)));
+  const score = Math.max(0, Math.min(100, Math.round(raw)));
+  const all = [...must, ...nice];
+  const held = heldSkills(model);
+  const confidence = held.length
+    ? +Math.min(1, held.reduce((a, s) => a + s.confidence, 0) / Math.max(4, held.length)).toFixed(2)
+    : 0;
+  return {
+    role: role.name,
+    roleId: role.id,
+    matchPercentage: score,
+    score,
+    matched: all.filter((r) => r.status === "have").map((r) => r.matchedSkill ?? r.label),
+    adjacent: all.filter((r) => r.status === "adjacent").map((r) => r.label),
+    missing: all.filter((r) => r.status === "gap").map((r) => r.label),
+    breakdown: all,
+    confidence,
+    insufficientEvidence: held.length < 3,
+  };
+}
+
+/** All roles scored and sorted best-first (stable: ties broken by role id). */
+export function rankRoles(model: SkillModel): RoleMatch[] {
+  return ROLES.map((r) => scoreRole(r, model)).sort(
+    (a, b) => b.score - a.score || (a.roleId ?? "").localeCompare(b.roleId ?? ""),
+  );
+}
+
+/**
+ * Preferred: matchRoles(skillModel). Legacy: matchRoles(techStack, topLanguages) with plain
+ * names (resolved through exact alias lookup only).
+ */
+export function matchRoles(modelOrStack: SkillModel | string[], topLanguages: string[] = []): RoleAnalysis {
+  const model = Array.isArray(modelOrStack)
+    ? skillModelFromNames([...modelOrStack, ...topLanguages])
+    : modelOrStack;
+  const out: RoleAnalysis = {};
+  for (const r of ROLES) out[r.id] = scoreRole(r, model);
+  return out;
 }
 
 export function generateRoleRecommendations(analysis: RoleAnalysis): {
   bestMatch: string;
+  bestMatchId: string;
   recommendations: string[];
 } {
-  // Find the role with highest score
-  const sortedRoles = Object.entries(analysis).sort((a, b) => b[1].score - a[1].score);
-  const bestMatch = sortedRoles[0][0];
-  const bestRole = sortedRoles[0][1];
-
-  const recommendations: string[] = [];
-
-  // Add specific recommendations based on the best matching role
-  if (bestMatch === "SDE") {
-    if (bestRole.score < 50) {
-      recommendations.push("Focus on core programming languages (JavaScript, Python, or Java)");
-      recommendations.push("Build projects using popular frameworks (React, Node.js)");
-    }
-    if (!bestRole.matched.some((skill: string) => skill.includes("React") || skill.includes("Vue"))) {
-      recommendations.push("Learn a modern frontend framework (React/Vue)");
-    }
-    if (!bestRole.matched.some((skill: string) => skill.includes("database"))) {
-      recommendations.push("Add database experience (MongoDB, PostgreSQL)");
-    }
-  } else if (bestMatch === "AI") {
-    if (!bestRole.matched.includes("Python")) {
-      recommendations.push("Python is essential for AI/ML roles - prioritize it");
-    }
-    if (!bestRole.matched.some((skill: string) => skill.includes("TensorFlow") || skill.includes("PyTorch"))) {
-      recommendations.push("Learn a deep learning framework (TensorFlow or PyTorch)");
-    }
-    recommendations.push("Build ML projects with real datasets");
-  } else if (bestMatch === "Cybersecurity") {
-    if (!bestRole.matched.some((skill: string) => ["Python", "C", "C++"].includes(skill))) {
-      recommendations.push("Learn Python or C/C++ for security tools development");
-    }
-    if (bestRole.score < 40) {
-      recommendations.push("Study networking fundamentals (TCP/IP, DNS)");
-      recommendations.push("Practice with security tools (Wireshark, Nmap)");
-    }
+  const sorted = Object.entries(analysis).sort((a, b) => b[1].score - a[1].score || a[0].localeCompare(b[0]));
+  const [bestId, best] = sorted[0] ?? ["", undefined];
+  if (!best) return { bestMatch: "", bestMatchId: "", recommendations: [] };
+  const recs: string[] = [];
+  if (best.score < 30) {
+    recs.push(
+      "Evidence is thin for every role so far; pick one direction and build 2-3 focused projects in it.",
+    );
   }
-
-  // General recommendations
-  if (Math.max(...Object.values(analysis).map(r => r.score)) < 30) {
-    recommendations.unshift("Consider focusing on one specific career path to build deeper expertise");
+  const gaps = (best.breakdown ?? [])
+    .filter((r) => r.status === "gap")
+    .sort((a, b) => (a.level === b.level ? b.weight - a.weight : a.level === "must" ? -1 : 1));
+  for (const g of gaps.slice(0, 4)) {
+    recs.push(
+      `${g.level === "must" ? "Core gap" : "Nice to have"} for ${best.role}: ${g.label}. Ship a small project that uses it.`,
+    );
   }
-
-  return { bestMatch, recommendations: recommendations.slice(0, 5) };
+  const adj = best.adjacent ?? [];
+  if (adj.length)
+    recs.push(`You have adjacent experience that shortens the path to: ${adj.slice(0, 3).join(", ")}.`);
+  return { bestMatch: best.role, bestMatchId: bestId, recommendations: recs.slice(0, 5) };
 }

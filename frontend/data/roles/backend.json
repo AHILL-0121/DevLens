@@ -1,0 +1,75 @@
+{
+  "id": "backend",
+  "name": "Backend Engineer",
+  "description": "Builds server-side services, APIs and data layers.",
+  "must": [
+    {
+      "skills": ["python", "java", "go", "nodejs", "csharp", "rust", "ruby", "php", "kotlin"],
+      "weight": 3
+    },
+    {
+      "skills": ["postgresql", "mysql", "mongodb", "sql", "redis", "sqlite"],
+      "weight": 2
+    },
+    {
+      "skills": [
+        "rest-api",
+        "graphql",
+        "grpc",
+        "django",
+        "flask",
+        "fastapi",
+        "express",
+        "nestjs",
+        "spring",
+        "rails",
+        "laravel",
+        "dotnet",
+        "gin"
+      ],
+      "weight": 2
+    },
+    {
+      "skill": "git",
+      "weight": 1
+    }
+  ],
+  "nice": [
+    {
+      "skill": "docker",
+      "weight": 1.5
+    },
+    {
+      "skill": "kubernetes",
+      "weight": 1
+    },
+    {
+      "skill": "aws",
+      "weight": 1
+    },
+    {
+      "skill": "microservices",
+      "weight": 1
+    },
+    {
+      "skill": "kafka",
+      "weight": 1
+    },
+    {
+      "skill": "testing",
+      "weight": 1
+    },
+    {
+      "skill": "ci-cd",
+      "weight": 1
+    },
+    {
+      "skill": "redis",
+      "weight": 1
+    },
+    {
+      "skill": "linux",
+      "weight": 1
+    }
+  ]
+}

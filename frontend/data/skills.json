@@ -1,0 +1,1669 @@
+{
+  "version": 1,
+  "skills": [
+    {
+      "id": "javascript",
+      "name": "JavaScript",
+      "aliases": ["js", "ecmascript", "es6", "vanilla js"],
+      "textUnsafeAliases": [],
+      "category": "language",
+      "related": ["typescript", "nodejs"],
+      "parents": [],
+      "packages": ["\r"]
+    },
+    {
+      "id": "typescript",
+      "name": "TypeScript",
+      "aliases": ["ts"],
+      "textUnsafeAliases": [],
+      "category": "language",
+      "related": ["javascript"],
+      "parents": ["javascript"],
+      "packages": ["typescript\r"]
+    },
+    {
+      "id": "python",
+      "name": "Python",
+      "aliases": ["py", "python3"],
+      "textUnsafeAliases": [],
+      "category": "language",
+      "related": [],
+      "parents": [],
+      "packages": ["\r"]
+    },
+    {
+      "id": "java",
+      "name": "Java",
+      "aliases": ["jdk", "jvm"],
+      "textUnsafeAliases": [],
+      "category": "language",
+      "related": ["kotlin", "scala", "csharp"],
+      "parents": [],
+      "packages": ["\r"]
+    },
+    {
+      "id": "kotlin",
+      "name": "Kotlin",
+      "aliases": ["kt"],
+      "textUnsafeAliases": [],
+      "category": "language",
+      "related": ["java", "android"],
+      "parents": [],
+      "packages": ["\r"]
+    },
+    {
+      "id": "c",
+      "name": "C",
+      "aliases": ["c language", "c programming"],
+      "textUnsafeAliases": ["c"],
+      "category": "language",
+      "related": ["cpp", "rust"],
+      "parents": [],
+      "packages": ["\r"]
+    },
+    {
+      "id": "cpp",
+      "name": "C++",
+      "aliases": ["cpp", "cplusplus", "c plus plus"],
+      "textUnsafeAliases": [],
+      "category": "language",
+      "related": ["c", "rust"],
+      "parents": [],
+      "packages": ["\r"]
+    },
+    {
+      "id": "csharp",
+      "name": "C#",
+      "aliases": ["c#", "c sharp", "csharp"],
+      "textUnsafeAliases": [],
+      "category": "language",
+      "related": ["java", "dotnet"],
+      "parents": [],
+      "packages": ["\r"]
+    },
+    {
+      "id": "go",
+      "name": "Go",
+      "aliases": ["golang"],
+      "textUnsafeAliases": ["go"],
+      "category": "language",
+      "related": ["rust", "python"],
+      "parents": [],
+      "packages": ["\r"]
+    },
+    {
+      "id": "rust",
+      "name": "Rust",
+      "aliases": ["rustlang"],
+      "textUnsafeAliases": [],
+      "category": "language",
+      "related": ["c", "cpp", "go"],
+      "parents": [],
+      "packages": ["\r"]
+    },
+    {
+      "id": "ruby",
+      "name": "Ruby",
+      "aliases": ["rb"],
+      "textUnsafeAliases": [],
+      "category": "language",
+      "related": ["python"],
+      "parents": [],
+      "packages": ["\r"]
+    },
+    {
+      "id": "php",
+      "name": "PHP",
+      "aliases": [],
+      "textUnsafeAliases": [],
+      "category": "language",
+      "related": ["javascript"],
+      "parents": [],
+      "packages": ["\r"]
+    },
+    {
+      "id": "swift",
+      "name": "Swift",
+      "aliases": [],
+      "textUnsafeAliases": ["swift"],
+      "category": "language",
+      "related": ["kotlin", "objective-c"],
+      "parents": [],
+      "packages": ["\r"]
+    },
+    {
+      "id": "objective-c",
+      "name": "Objective-C",
+      "aliases": ["objc", "objective c"],
+      "textUnsafeAliases": [],
+      "category": "language",
+      "related": ["swift"],
+      "parents": [],
+      "packages": ["\r"]
+    },
+    {
+      "id": "dart",
+      "name": "Dart",
+      "aliases": [],
+      "textUnsafeAliases": [],
+      "category": "language",
+      "related": ["kotlin", "swift"],
+      "parents": [],
+      "packages": ["\r"]
+    },
+    {
+      "id": "scala",
+      "name": "Scala",
+      "aliases": [],
+      "textUnsafeAliases": [],
+      "category": "language",
+      "related": ["java", "kotlin", "spark"],
+      "parents": [],
+      "packages": ["\r"]
+    },
+    {
+      "id": "r",
+      "name": "R",
+      "aliases": ["rlang", "r programming", "rstats", "r language"],
+      "textUnsafeAliases": ["r"],
+      "category": "language",
+      "related": ["python", "julia"],
+      "parents": [],
+      "packages": ["\r"]
+    },
+    {
+      "id": "julia",
+      "name": "Julia",
+      "aliases": ["julialang"],
+      "textUnsafeAliases": ["julia"],
+      "category": "language",
+      "related": ["python", "r"],
+      "parents": [],
+      "packages": ["\r"]
+    },
+    {
+      "id": "matlab",
+      "name": "MATLAB",
+      "aliases": [],
+      "textUnsafeAliases": [],
+      "category": "language",
+      "related": ["python", "r"],
+      "parents": [],
+      "packages": ["\r"]
+    },
+    {
+      "id": "lua",
+      "name": "Lua",
+      "aliases": [],
+      "textUnsafeAliases": [],
+      "category": "language",
+      "related": [],
+      "parents": [],
+      "packages": ["\r"]
+    },
+    {
+      "id": "perl",
+      "name": "Perl",
+      "aliases": [],
+      "textUnsafeAliases": [],
+      "category": "language",
+      "related": [],
+      "parents": [],
+      "packages": ["\r"]
+    },
+    {
+      "id": "haskell",
+      "name": "Haskell",
+      "aliases": [],
+      "textUnsafeAliases": [],
+      "category": "language",
+      "related": ["ocaml"],
+      "parents": [],
+      "packages": ["\r"]
+    },
+    {
+      "id": "ocaml",
+      "name": "OCaml",
+      "aliases": [],
+      "textUnsafeAliases": [],
+      "category": "language",
+      "related": ["haskell"],
+      "parents": [],
+      "packages": ["\r"]
+    },
+    {
+      "id": "elixir",
+      "name": "Elixir",
+      "aliases": [],
+      "textUnsafeAliases": [],
+      "category": "language",
+      "related": ["ruby"],
+      "parents": [],
+      "packages": ["\r"]
+    },
+    {
+      "id": "clojure",
+      "name": "Clojure",
+      "aliases": [],
+      "textUnsafeAliases": [],
+      "category": "language",
+      "related": [],
+      "parents": [],
+      "packages": ["\r"]
+    },
+    {
+      "id": "groovy",
+      "name": "Groovy",
+      "aliases": [],
+      "textUnsafeAliases": [],
+      "category": "language",
+      "related": [],
+      "parents": [],
+      "packages": ["\r"]
+    },
+    {
+      "id": "zig",
+      "name": "Zig",
+      "aliases": [],
+      "textUnsafeAliases": [],
+      "category": "language",
+      "related": ["c", "rust"],
+      "parents": [],
+      "packages": ["\r"]
+    },
+    {
+      "id": "shell",
+      "name": "Shell/Bash",
+      "aliases": ["bash", "zsh", "shell scripting", "sh", "batchfile"],
+      "textUnsafeAliases": ["shell"],
+      "category": "language",
+      "related": ["powershell", "linux"],
+      "parents": [],
+      "packages": ["\r"]
+    },
+    {
+      "id": "powershell",
+      "name": "PowerShell",
+      "aliases": ["pwsh"],
+      "textUnsafeAliases": [],
+      "category": "language",
+      "related": ["shell"],
+      "parents": [],
+      "packages": ["\r"]
+    },
+    {
+      "id": "assembly",
+      "name": "Assembly",
+      "aliases": ["asm", "nasm", "x86 assembly"],
+      "textUnsafeAliases": [],
+      "category": "language",
+      "related": ["c", "reverse-engineering"],
+      "parents": [],
+      "packages": ["\r"]
+    },
+    {
+      "id": "solidity",
+      "name": "Solidity",
+      "aliases": [],
+      "textUnsafeAliases": [],
+      "category": "language",
+      "related": ["web3"],
+      "parents": [],
+      "packages": ["\r"]
+    },
+    {
+      "id": "sql",
+      "name": "SQL",
+      "aliases": ["tsql", "plpgsql", "pl/pgsql", "plsql"],
+      "textUnsafeAliases": [],
+      "category": "language",
+      "related": ["postgresql", "mysql"],
+      "parents": [],
+      "packages": ["\r"]
+    },
+    {
+      "id": "html",
+      "name": "HTML",
+      "aliases": ["html5"],
+      "textUnsafeAliases": [],
+      "category": "language",
+      "related": ["css"],
+      "parents": [],
+      "packages": ["\r"]
+    },
+    {
+      "id": "css",
+      "name": "CSS",
+      "aliases": ["css3"],
+      "textUnsafeAliases": [],
+      "category": "language",
+      "related": [],
+      "parents": [],
+      "packages": ["\r"]
+    },
+    {
+      "id": "sass",
+      "name": "Sass",
+      "aliases": ["scss"],
+      "textUnsafeAliases": ["less"],
+      "category": "language",
+      "related": ["css"],
+      "parents": ["css"],
+      "packages": ["sass\r"]
+    },
+    {
+      "id": "react",
+      "name": "React",
+      "aliases": ["reactjs", "react.js"],
+      "textUnsafeAliases": ["react"],
+      "category": "frontend",
+      "related": ["nextjs", "vue", "angular", "svelte"],
+      "parents": ["javascript"],
+      "packages": ["react", "react-dom\r"]
+    },
+    {
+      "id": "nextjs",
+      "name": "Next.js",
+      "aliases": ["next.js", "next-js"],
+      "textUnsafeAliases": ["next"],
+      "category": "frontend",
+      "related": ["react", "nuxt"],
+      "parents": ["react"],
+      "packages": ["next\r"]
+    },
+    {
+      "id": "vue",
+      "name": "Vue.js",
+      "aliases": ["vuejs", "vue.js", "vue 3"],
+      "textUnsafeAliases": [],
+      "category": "frontend",
+      "related": ["react", "angular", "svelte"],
+      "parents": ["javascript"],
+      "packages": ["vue\r"]
+    },
+    {
+      "id": "nuxt",
+      "name": "Nuxt",
+      "aliases": ["nuxt.js", "nuxtjs"],
+      "textUnsafeAliases": [],
+      "category": "frontend",
+      "related": ["nextjs"],
+      "parents": ["vue"],
+      "packages": ["nuxt\r"]
+    },
+    {
+      "id": "angular",
+      "name": "Angular",
+      "aliases": ["angularjs", "angular.js"],
+      "textUnsafeAliases": [],
+      "category": "frontend",
+      "related": ["react", "vue"],
+      "parents": ["typescript"],
+      "packages": ["@angular/core\r"]
+    },
+    {
+      "id": "svelte",
+      "name": "Svelte",
+      "aliases": ["sveltekit"],
+      "textUnsafeAliases": [],
+      "category": "frontend",
+      "related": ["react", "vue"],
+      "parents": ["javascript"],
+      "packages": ["svelte\r"]
+    },
+    {
+      "id": "redux",
+      "name": "Redux",
+      "aliases": ["redux toolkit"],
+      "textUnsafeAliases": ["rtk"],
+      "category": "frontend",
+      "related": ["react"],
+      "parents": ["react"],
+      "packages": ["redux", "@reduxjs/toolkit\r"]
+    },
+    {
+      "id": "tailwind",
+      "name": "Tailwind CSS",
+      "aliases": ["tailwindcss", "tailwind css"],
+      "textUnsafeAliases": [],
+      "category": "frontend",
+      "related": ["bootstrap"],
+      "parents": ["css"],
+      "packages": ["tailwindcss\r"]
+    },
+    {
+      "id": "bootstrap",
+      "name": "Bootstrap",
+      "aliases": [],
+      "textUnsafeAliases": [],
+      "category": "frontend",
+      "related": ["tailwind"],
+      "parents": ["css"],
+      "packages": ["bootstrap\r"]
+    },
+    {
+      "id": "webpack",
+      "name": "Webpack",
+      "aliases": [],
+      "textUnsafeAliases": [],
+      "category": "frontend",
+      "related": [],
+      "parents": ["javascript"],
+      "packages": ["webpack\r"]
+    },
+    {
+      "id": "vite",
+      "name": "Vite",
+      "aliases": [],
+      "textUnsafeAliases": [],
+      "category": "frontend",
+      "related": [],
+      "parents": ["javascript"],
+      "packages": ["vite\r"]
+    },
+    {
+      "id": "threejs",
+      "name": "Three.js",
+      "aliases": ["three.js", "webgl"],
+      "textUnsafeAliases": [],
+      "category": "frontend",
+      "related": [],
+      "parents": [],
+      "packages": ["three\r"]
+    },
+    {
+      "id": "d3",
+      "name": "D3.js",
+      "aliases": ["d3.js", "data visualization"],
+      "textUnsafeAliases": [],
+      "category": "frontend",
+      "related": [],
+      "parents": [],
+      "packages": ["d3\r"]
+    },
+    {
+      "id": "jquery",
+      "name": "jQuery",
+      "aliases": [],
+      "textUnsafeAliases": [],
+      "category": "frontend",
+      "related": [],
+      "parents": ["javascript"],
+      "packages": ["jquery\r"]
+    },
+    {
+      "id": "gatsby",
+      "name": "Gatsby",
+      "aliases": [],
+      "textUnsafeAliases": [],
+      "category": "frontend",
+      "related": [],
+      "parents": ["react"],
+      "packages": ["gatsby\r"]
+    },
+    {
+      "id": "remix",
+      "name": "Remix",
+      "aliases": [],
+      "textUnsafeAliases": ["remix"],
+      "category": "frontend",
+      "related": [],
+      "parents": ["react"],
+      "packages": ["@remix-run/react\r"]
+    },
+    {
+      "id": "astro",
+      "name": "Astro",
+      "aliases": [],
+      "textUnsafeAliases": ["astro"],
+      "category": "frontend",
+      "related": [],
+      "parents": [],
+      "packages": ["astro\r"]
+    },
+    {
+      "id": "electron",
+      "name": "Electron",
+      "aliases": ["electronjs"],
+      "textUnsafeAliases": [],
+      "category": "frontend",
+      "related": [],
+      "parents": [],
+      "packages": ["electron\r"]
+    },
+    {
+      "id": "webassembly",
+      "name": "WebAssembly",
+      "aliases": ["wasm"],
+      "textUnsafeAliases": [],
+      "category": "frontend",
+      "related": ["rust", "cpp"],
+      "parents": [],
+      "packages": ["\r"]
+    },
+    {
+      "id": "graphql",
+      "name": "GraphQL",
+      "aliases": [],
+      "textUnsafeAliases": ["apollo"],
+      "category": "backend",
+      "related": [],
+      "parents": [],
+      "packages": ["graphql", "apollo-server\r"]
+    },
+    {
+      "id": "nodejs",
+      "name": "Node.js",
+      "aliases": ["node.js", "node", "node js"],
+      "textUnsafeAliases": ["node"],
+      "category": "backend",
+      "related": ["javascript", "express"],
+      "parents": [],
+      "packages": ["\r"]
+    },
+    {
+      "id": "express",
+      "name": "Express.js",
+      "aliases": ["expressjs", "express.js"],
+      "textUnsafeAliases": ["express"],
+      "category": "backend",
+      "related": [],
+      "parents": ["nodejs"],
+      "packages": ["express\r"]
+    },
+    {
+      "id": "nestjs",
+      "name": "NestJS",
+      "aliases": ["nest.js"],
+      "textUnsafeAliases": [],
+      "category": "backend",
+      "related": ["express"],
+      "parents": ["nodejs"],
+      "packages": ["@nestjs/core\r"]
+    },
+    {
+      "id": "django",
+      "name": "Django",
+      "aliases": ["django rest framework"],
+      "textUnsafeAliases": ["drf"],
+      "category": "backend",
+      "related": [],
+      "parents": ["python"],
+      "packages": ["django", "djangorestframework\r"]
+    },
+    {
+      "id": "flask",
+      "name": "Flask",
+      "aliases": [],
+      "textUnsafeAliases": [],
+      "category": "backend",
+      "related": [],
+      "parents": ["python"],
+      "packages": ["flask\r"]
+    },
+    {
+      "id": "fastapi",
+      "name": "FastAPI",
+      "aliases": [],
+      "textUnsafeAliases": [],
+      "category": "backend",
+      "related": [],
+      "parents": ["python"],
+      "packages": ["fastapi\r"]
+    },
+    {
+      "id": "spring",
+      "name": "Spring Boot",
+      "aliases": ["spring boot", "spring framework", "spring-boot"],
+      "textUnsafeAliases": ["spring"],
+      "category": "backend",
+      "related": [],
+      "parents": ["java"],
+      "packages": ["spring-boot*", "spring-core", "spring-web*\r"]
+    },
+    {
+      "id": "rails",
+      "name": "Ruby on Rails",
+      "aliases": ["ruby on rails", "rails"],
+      "textUnsafeAliases": [],
+      "category": "backend",
+      "related": ["ruby"],
+      "parents": ["ruby"],
+      "packages": ["rails\r"]
+    },
+    {
+      "id": "laravel",
+      "name": "Laravel",
+      "aliases": [],
+      "textUnsafeAliases": [],
+      "category": "backend",
+      "related": [],
+      "parents": ["php"],
+      "packages": ["laravel/framework\r"]
+    },
+    {
+      "id": "dotnet",
+      "name": ".NET",
+      "aliases": ["asp.net", "asp.net core", "dotnet", ".net core"],
+      "textUnsafeAliases": [],
+      "category": "backend",
+      "related": ["csharp"],
+      "parents": ["csharp"],
+      "packages": ["\r"]
+    },
+    {
+      "id": "gin",
+      "name": "Gin",
+      "aliases": ["gin-gonic"],
+      "textUnsafeAliases": [],
+      "category": "backend",
+      "related": ["go"],
+      "parents": ["go"],
+      "packages": ["github.com/gin-gonic/gin\r"]
+    },
+    {
+      "id": "grpc",
+      "name": "gRPC",
+      "aliases": ["protobuf", "protocol buffers"],
+      "textUnsafeAliases": [],
+      "category": "backend",
+      "related": [],
+      "parents": [],
+      "packages": ["grpc", "grpcio", "google.golang.org/grpc", "@grpc/grpc-js\r"]
+    },
+    {
+      "id": "rest-api",
+      "name": "REST API",
+      "aliases": ["restful", "rest api", "rest apis", "restful api"],
+      "textUnsafeAliases": [],
+      "category": "backend",
+      "related": ["graphql"],
+      "parents": [],
+      "packages": ["\r"]
+    },
+    {
+      "id": "microservices",
+      "name": "Microservices",
+      "aliases": ["microservice"],
+      "textUnsafeAliases": [],
+      "category": "backend",
+      "related": ["kubernetes", "docker"],
+      "parents": [],
+      "packages": ["\r"]
+    },
+    {
+      "id": "kafka",
+      "name": "Apache Kafka",
+      "aliases": ["kafka"],
+      "textUnsafeAliases": [],
+      "category": "backend",
+      "related": ["rabbitmq"],
+      "parents": [],
+      "packages": ["kafkajs", "kafka-python", "confluent-kafka\r"]
+    },
+    {
+      "id": "rabbitmq",
+      "name": "RabbitMQ",
+      "aliases": ["amqp"],
+      "textUnsafeAliases": [],
+      "category": "backend",
+      "related": ["kafka"],
+      "parents": [],
+      "packages": ["amqplib", "pika\r"]
+    },
+    {
+      "id": "websocket",
+      "name": "WebSockets",
+      "aliases": ["websockets", "socket.io"],
+      "textUnsafeAliases": [],
+      "category": "backend",
+      "related": [],
+      "parents": [],
+      "packages": ["socket.io", "ws\r"]
+    },
+    {
+      "id": "postgresql",
+      "name": "PostgreSQL",
+      "aliases": ["postgres", "psql"],
+      "textUnsafeAliases": [],
+      "category": "database",
+      "related": ["mysql", "sql"],
+      "parents": [],
+      "packages": ["pg", "psycopg2", "psycopg2-binary", "asyncpg", "psycopg\r"]
+    },
+    {
+      "id": "mysql",
+      "name": "MySQL",
+      "aliases": ["mariadb"],
+      "textUnsafeAliases": [],
+      "category": "database",
+      "related": ["postgresql", "sql"],
+      "parents": [],
+      "packages": ["mysql", "mysql2", "mysqlclient\r"]
+    },
+    {
+      "id": "mongodb",
+      "name": "MongoDB",
+      "aliases": ["mongo", "mongoose"],
+      "textUnsafeAliases": [],
+      "category": "database",
+      "related": [],
+      "parents": [],
+      "packages": ["mongodb", "mongoose", "pymongo\r"]
+    },
+    {
+      "id": "redis",
+      "name": "Redis",
+      "aliases": [],
+      "textUnsafeAliases": [],
+      "category": "database",
+      "related": [],
+      "parents": [],
+      "packages": ["redis", "ioredis", "redis-py\r"]
+    },
+    {
+      "id": "sqlite",
+      "name": "SQLite",
+      "aliases": ["sqlite3"],
+      "textUnsafeAliases": [],
+      "category": "database",
+      "related": ["sql"],
+      "parents": [],
+      "packages": ["sqlite3", "better-sqlite3\r"]
+    },
+    {
+      "id": "elasticsearch",
+      "name": "Elasticsearch",
+      "aliases": ["opensearch"],
+      "textUnsafeAliases": ["elk"],
+      "category": "database",
+      "related": [],
+      "parents": [],
+      "packages": ["elasticsearch", "@elastic/elasticsearch\r"]
+    },
+    {
+      "id": "dynamodb",
+      "name": "DynamoDB",
+      "aliases": [],
+      "textUnsafeAliases": [],
+      "category": "database",
+      "related": ["aws", "mongodb"],
+      "parents": [],
+      "packages": ["\r"]
+    },
+    {
+      "id": "neo4j",
+      "name": "Neo4j",
+      "aliases": ["graph database"],
+      "textUnsafeAliases": [],
+      "category": "database",
+      "related": [],
+      "parents": [],
+      "packages": ["neo4j", "neo4j-driver\r"]
+    },
+    {
+      "id": "prisma",
+      "name": "Prisma",
+      "aliases": ["prisma orm"],
+      "textUnsafeAliases": [],
+      "category": "database",
+      "related": ["postgresql"],
+      "parents": [],
+      "packages": ["prisma", "@prisma/client\r"]
+    },
+    {
+      "id": "sqlalchemy",
+      "name": "SQLAlchemy",
+      "aliases": [],
+      "textUnsafeAliases": [],
+      "category": "database",
+      "related": [],
+      "parents": ["python"],
+      "packages": ["sqlalchemy\r"]
+    },
+    {
+      "id": "supabase",
+      "name": "Supabase",
+      "aliases": [],
+      "textUnsafeAliases": [],
+      "category": "database",
+      "related": ["postgresql"],
+      "parents": [],
+      "packages": ["@supabase/supabase-js", "supabase\r"]
+    },
+    {
+      "id": "firebase",
+      "name": "Firebase",
+      "aliases": ["firestore"],
+      "textUnsafeAliases": [],
+      "category": "database",
+      "related": [],
+      "parents": [],
+      "packages": ["firebase", "firebase-admin\r"]
+    },
+    {
+      "id": "docker",
+      "name": "Docker",
+      "aliases": ["dockerfile", "docker-compose", "docker compose", "containerization"],
+      "textUnsafeAliases": ["containers"],
+      "category": "devops",
+      "related": ["kubernetes"],
+      "parents": [],
+      "packages": ["\r"]
+    },
+    {
+      "id": "kubernetes",
+      "name": "Kubernetes",
+      "aliases": ["k8s", "kubectl"],
+      "textUnsafeAliases": [],
+      "category": "devops",
+      "related": ["docker", "helm"],
+      "parents": [],
+      "packages": ["@kubernetes/client-node", "kubernetes\r"]
+    },
+    {
+      "id": "helm",
+      "name": "Helm",
+      "aliases": ["helm charts"],
+      "textUnsafeAliases": [],
+      "category": "devops",
+      "related": [],
+      "parents": ["kubernetes"],
+      "packages": ["\r"]
+    },
+    {
+      "id": "terraform",
+      "name": "Terraform",
+      "aliases": ["hcl", "infrastructure as code"],
+      "textUnsafeAliases": ["iac"],
+      "category": "devops",
+      "related": ["ansible", "aws"],
+      "parents": [],
+      "packages": ["\r"]
+    },
+    {
+      "id": "ansible",
+      "name": "Ansible",
+      "aliases": [],
+      "textUnsafeAliases": [],
+      "category": "devops",
+      "related": ["terraform"],
+      "parents": [],
+      "packages": ["ansible\r"]
+    },
+    {
+      "id": "github-actions",
+      "name": "GitHub Actions",
+      "aliases": ["gh actions", "github workflows"],
+      "textUnsafeAliases": [],
+      "category": "devops",
+      "related": [],
+      "parents": ["ci-cd"],
+      "packages": ["\r"]
+    },
+    {
+      "id": "jenkins",
+      "name": "Jenkins",
+      "aliases": ["jenkinsfile"],
+      "textUnsafeAliases": [],
+      "category": "devops",
+      "related": [],
+      "parents": ["ci-cd"],
+      "packages": ["\r"]
+    },
+    {
+      "id": "ci-cd",
+      "name": "CI/CD",
+      "aliases": ["cicd", "ci/cd", "continuous integration", "continuous delivery", "gitlab ci", "circleci"],
+      "textUnsafeAliases": [],
+      "category": "devops",
+      "related": ["github-actions", "jenkins"],
+      "parents": [],
+      "packages": ["\r"]
+    },
+    {
+      "id": "argocd",
+      "name": "Argo CD",
+      "aliases": ["argo cd", "gitops"],
+      "textUnsafeAliases": [],
+      "category": "devops",
+      "related": [],
+      "parents": ["kubernetes"],
+      "packages": ["\r"]
+    },
+    {
+      "id": "linux",
+      "name": "Linux",
+      "aliases": ["ubuntu", "debian", "sysadmin"],
+      "textUnsafeAliases": [],
+      "category": "devops",
+      "related": ["shell"],
+      "parents": [],
+      "packages": ["\r"]
+    },
+    {
+      "id": "nginx",
+      "name": "Nginx",
+      "aliases": [],
+      "textUnsafeAliases": [],
+      "category": "devops",
+      "related": [],
+      "parents": [],
+      "packages": ["\r"]
+    },
+    {
+      "id": "prometheus",
+      "name": "Prometheus",
+      "aliases": [],
+      "textUnsafeAliases": [],
+      "category": "devops",
+      "related": ["grafana"],
+      "parents": [],
+      "packages": ["prom-client", "prometheus-client\r"]
+    },
+    {
+      "id": "grafana",
+      "name": "Grafana",
+      "aliases": [],
+      "textUnsafeAliases": ["observability", "monitoring"],
+      "category": "devops",
+      "related": ["prometheus"],
+      "parents": [],
+      "packages": ["\r"]
+    },
+    {
+      "id": "aws",
+      "name": "AWS",
+      "aliases": ["amazon web services", "ec2", "cloudformation"],
+      "textUnsafeAliases": ["lambda", "s3"],
+      "category": "cloud",
+      "related": ["gcp", "azure"],
+      "parents": [],
+      "packages": ["boto3", "aws-sdk", "@aws-sdk/*\r"]
+    },
+    {
+      "id": "gcp",
+      "name": "Google Cloud",
+      "aliases": ["google cloud", "gcp", "bigquery"],
+      "textUnsafeAliases": [],
+      "category": "cloud",
+      "related": ["aws", "azure"],
+      "parents": [],
+      "packages": ["google-cloud-*\r"]
+    },
+    {
+      "id": "azure",
+      "name": "Microsoft Azure",
+      "aliases": ["azure"],
+      "textUnsafeAliases": [],
+      "category": "cloud",
+      "related": ["aws", "gcp"],
+      "parents": [],
+      "packages": ["azure-*", "@azure/*\r"]
+    },
+    {
+      "id": "vercel",
+      "name": "Vercel",
+      "aliases": [],
+      "textUnsafeAliases": [],
+      "category": "cloud",
+      "related": ["nextjs"],
+      "parents": [],
+      "packages": ["\r"]
+    },
+    {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "aliases": ["cloudflare workers"],
+      "textUnsafeAliases": [],
+      "category": "cloud",
+      "related": [],
+      "parents": [],
+      "packages": ["wrangler\r"]
+    },
+    {
+      "id": "serverless",
+      "name": "Serverless",
+      "aliases": [],
+      "textUnsafeAliases": [],
+      "category": "cloud",
+      "related": ["aws"],
+      "parents": [],
+      "packages": ["serverless\r"]
+    },
+    {
+      "id": "pytorch",
+      "name": "PyTorch",
+      "aliases": ["torch", "pytorch lightning"],
+      "textUnsafeAliases": [],
+      "category": "ml",
+      "related": ["tensorflow", "deep-learning"],
+      "parents": ["python"],
+      "packages": ["torch", "torchvision", "pytorch-lightning\r"]
+    },
+    {
+      "id": "tensorflow",
+      "name": "TensorFlow",
+      "aliases": ["tensorflow.js"],
+      "textUnsafeAliases": ["tf"],
+      "category": "ml",
+      "related": ["pytorch", "keras"],
+      "parents": ["python"],
+      "packages": ["tensorflow", "tensorflow-gpu", "@tensorflow/tfjs\r"]
+    },
+    {
+      "id": "keras",
+      "name": "Keras",
+      "aliases": [],
+      "textUnsafeAliases": [],
+      "category": "ml",
+      "related": [],
+      "parents": ["tensorflow"],
+      "packages": ["keras\r"]
+    },
+    {
+      "id": "scikit-learn",
+      "name": "scikit-learn",
+      "aliases": ["sklearn", "scikit learn"],
+      "textUnsafeAliases": [],
+      "category": "ml",
+      "related": ["pandas", "machine-learning"],
+      "parents": ["python"],
+      "packages": ["scikit-learn", "sklearn\r"]
+    },
+    {
+      "id": "pandas",
+      "name": "pandas",
+      "aliases": [],
+      "textUnsafeAliases": [],
+      "category": "data",
+      "related": ["numpy"],
+      "parents": ["python"],
+      "packages": ["pandas\r"]
+    },
+    {
+      "id": "numpy",
+      "name": "NumPy",
+      "aliases": [],
+      "textUnsafeAliases": [],
+      "category": "data",
+      "related": ["pandas"],
+      "parents": ["python"],
+      "packages": ["numpy\r"]
+    },
+    {
+      "id": "jupyter",
+      "name": "Jupyter",
+      "aliases": ["jupyter notebook", "ipynb", "notebooks"],
+      "textUnsafeAliases": [],
+      "category": "data",
+      "related": [],
+      "parents": ["python"],
+      "packages": ["jupyter", "notebook", "jupyterlab", "ipykernel\r"]
+    },
+    {
+      "id": "huggingface",
+      "name": "Hugging Face",
+      "aliases": ["transformers", "hugging face", "huggingface"],
+      "textUnsafeAliases": [],
+      "category": "ml",
+      "related": ["llm", "nlp"],
+      "parents": ["python"],
+      "packages": ["transformers", "datasets", "huggingface-hub\r"]
+    },
+    {
+      "id": "opencv",
+      "name": "OpenCV",
+      "aliases": ["opencv-python"],
+      "textUnsafeAliases": [],
+      "category": "ml",
+      "related": ["computer-vision"],
+      "parents": [],
+      "packages": ["opencv-python", "opencv-python-headless", "opencv4nodejs\r"]
+    },
+    {
+      "id": "machine-learning",
+      "name": "Machine Learning",
+      "aliases": ["ml", "machine learning", "supervised learning"],
+      "textUnsafeAliases": [],
+      "category": "ml",
+      "related": ["deep-learning", "scikit-learn"],
+      "parents": [],
+      "packages": ["\r"]
+    },
+    {
+      "id": "deep-learning",
+      "name": "Deep Learning",
+      "aliases": ["neural networks", "neural network", "deeplearning"],
+      "textUnsafeAliases": ["cnn"],
+      "category": "ml",
+      "related": ["machine-learning", "pytorch"],
+      "parents": [],
+      "packages": ["\r"]
+    },
+    {
+      "id": "nlp",
+      "name": "NLP",
+      "aliases": ["natural language processing", "text classification", "sentiment analysis"],
+      "textUnsafeAliases": [],
+      "category": "ml",
+      "related": ["llm", "huggingface"],
+      "parents": [],
+      "packages": ["nltk", "spacy\r"]
+    },
+    {
+      "id": "computer-vision",
+      "name": "Computer Vision",
+      "aliases": ["image classification", "object detection", "image segmentation"],
+      "textUnsafeAliases": [],
+      "category": "ml",
+      "related": ["opencv", "deep-learning"],
+      "parents": [],
+      "packages": ["\r"]
+    },
+    {
+      "id": "llm",
+      "name": "LLM",
+      "aliases": [
+        "llms",
+        "large language model",
+        "large language models",
+        "rag",
+        "retrieval augmented generation",
+        "chatgpt",
+        "openai api"
+      ],
+      "textUnsafeAliases": ["gpt"],
+      "category": "ml",
+      "related": ["nlp", "langchain"],
+      "parents": [],
+      "packages": ["openai", "anthropic\r"]
+    },
+    {
+      "id": "langchain",
+      "name": "LangChain",
+      "aliases": ["langgraph", "llamaindex"],
+      "textUnsafeAliases": [],
+      "category": "ml",
+      "related": ["llm"],
+      "parents": ["python"],
+      "packages": ["langchain", "llama-index\r"]
+    },
+    {
+      "id": "mlflow",
+      "name": "MLflow",
+      "aliases": ["mlops"],
+      "textUnsafeAliases": [],
+      "category": "ml",
+      "related": [],
+      "parents": [],
+      "packages": ["mlflow\r"]
+    },
+    {
+      "id": "xgboost",
+      "name": "XGBoost",
+      "aliases": ["lightgbm", "gradient boosting"],
+      "textUnsafeAliases": [],
+      "category": "ml",
+      "related": ["scikit-learn"],
+      "parents": ["python"],
+      "packages": ["xgboost", "lightgbm\r"]
+    },
+    {
+      "id": "spark",
+      "name": "Apache Spark",
+      "aliases": ["pyspark"],
+      "textUnsafeAliases": [],
+      "category": "data",
+      "related": ["scala", "airflow"],
+      "parents": [],
+      "packages": ["pyspark\r"]
+    },
+    {
+      "id": "airflow",
+      "name": "Apache Airflow",
+      "aliases": [],
+      "textUnsafeAliases": [],
+      "category": "data",
+      "related": [],
+      "parents": ["python"],
+      "packages": ["apache-airflow\r"]
+    },
+    {
+      "id": "dbt",
+      "name": "dbt",
+      "aliases": [],
+      "textUnsafeAliases": [],
+      "category": "data",
+      "related": [],
+      "parents": ["sql"],
+      "packages": ["dbt-core\r"]
+    },
+    {
+      "id": "data-analysis",
+      "name": "Data Analysis",
+      "aliases": ["data analytics", "data science"],
+      "textUnsafeAliases": ["eda"],
+      "category": "data",
+      "related": ["pandas", "sql"],
+      "parents": [],
+      "packages": ["\r"]
+    },
+    {
+      "id": "penetration-testing",
+      "name": "Penetration Testing",
+      "aliases": ["pentest", "pentesting", "pen testing", "red team", "redteam", "ethical hacking"],
+      "textUnsafeAliases": ["hacking"],
+      "category": "security",
+      "related": ["owasp", "metasploit"],
+      "parents": [],
+      "packages": ["\r"]
+    },
+    {
+      "id": "cryptography",
+      "name": "Cryptography",
+      "aliases": ["crypto algorithms", "encryption"],
+      "textUnsafeAliases": ["aes", "rsa", "tls"],
+      "category": "security",
+      "related": [],
+      "parents": [],
+      "packages": ["cryptography", "pycryptodome\r"]
+    },
+    {
+      "id": "ctf",
+      "name": "CTF",
+      "aliases": ["capture the flag", "ctf-writeups", "hackthebox", "tryhackme"],
+      "textUnsafeAliases": [],
+      "category": "security",
+      "related": ["penetration-testing"],
+      "parents": [],
+      "packages": ["\r"]
+    },
+    {
+      "id": "reverse-engineering",
+      "name": "Reverse Engineering",
+      "aliases": ["reversing", "disassembly", "ghidra", "ida pro", "decompiler"],
+      "textUnsafeAliases": [],
+      "category": "security",
+      "related": ["assembly", "malware-analysis"],
+      "parents": [],
+      "packages": ["\r"]
+    },
+    {
+      "id": "malware-analysis",
+      "name": "Malware Analysis",
+      "aliases": ["malware", "yara"],
+      "textUnsafeAliases": [],
+      "category": "security",
+      "related": ["reverse-engineering"],
+      "parents": [],
+      "packages": ["\r"]
+    },
+    {
+      "id": "owasp",
+      "name": "OWASP",
+      "aliases": ["owasp top 10", "xss", "sql injection", "csrf", "web security", "web-security"],
+      "textUnsafeAliases": [],
+      "category": "security",
+      "related": ["penetration-testing"],
+      "parents": [],
+      "packages": ["\r"]
+    },
+    {
+      "id": "exploit-development",
+      "name": "Exploit Development",
+      "aliases": ["exploit", "exploits", "cve", "buffer overflow", "fuzzing", "vulnerability research"],
+      "textUnsafeAliases": [],
+      "category": "security",
+      "related": ["reverse-engineering"],
+      "parents": [],
+      "packages": ["\r"]
+    },
+    {
+      "id": "network-security",
+      "name": "Network Security",
+      "aliases": ["firewall", "vpn", "packet analysis", "network scanning"],
+      "textUnsafeAliases": ["ids", "ips"],
+      "category": "security",
+      "related": ["nmap", "wireshark"],
+      "parents": [],
+      "packages": ["scapy\r"]
+    },
+    {
+      "id": "nmap",
+      "name": "Nmap",
+      "aliases": [],
+      "textUnsafeAliases": [],
+      "category": "security",
+      "related": ["wireshark"],
+      "parents": [],
+      "packages": ["python-nmap\r"]
+    },
+    {
+      "id": "wireshark",
+      "name": "Wireshark",
+      "aliases": ["tshark", "pcap"],
+      "textUnsafeAliases": [],
+      "category": "security",
+      "related": ["nmap"],
+      "parents": [],
+      "packages": ["\r"]
+    },
+    {
+      "id": "metasploit",
+      "name": "Metasploit",
+      "aliases": [],
+      "textUnsafeAliases": [],
+      "category": "security",
+      "related": ["penetration-testing"],
+      "parents": [],
+      "packages": ["\r"]
+    },
+    {
+      "id": "burp-suite",
+      "name": "Burp Suite",
+      "aliases": ["burpsuite", "burp"],
+      "textUnsafeAliases": [],
+      "category": "security",
+      "related": ["owasp"],
+      "parents": [],
+      "packages": ["\r"]
+    },
+    {
+      "id": "kali-linux",
+      "name": "Kali Linux",
+      "aliases": ["kali"],
+      "textUnsafeAliases": [],
+      "category": "security",
+      "related": ["penetration-testing", "linux"],
+      "parents": [],
+      "packages": ["\r"]
+    },
+    {
+      "id": "siem",
+      "name": "SIEM",
+      "aliases": ["splunk", "threat hunting", "incident response", "blue team", "security operations"],
+      "textUnsafeAliases": ["soc"],
+      "category": "security",
+      "related": ["forensics"],
+      "parents": [],
+      "packages": ["\r"]
+    },
+    {
+      "id": "forensics",
+      "name": "Digital Forensics",
+      "aliases": ["dfir", "digital forensics", "memory forensics"],
+      "textUnsafeAliases": [],
+      "category": "security",
+      "related": ["siem"],
+      "parents": [],
+      "packages": ["\r"]
+    },
+    {
+      "id": "osint",
+      "name": "OSINT",
+      "aliases": ["open source intelligence"],
+      "textUnsafeAliases": [],
+      "category": "security",
+      "related": [],
+      "parents": [],
+      "packages": ["\r"]
+    },
+    {
+      "id": "android",
+      "name": "Android",
+      "aliases": ["android sdk", "android studio", "jetpack"],
+      "textUnsafeAliases": [],
+      "category": "mobile",
+      "related": ["kotlin", "java"],
+      "parents": [],
+      "packages": ["\r"]
+    },
+    {
+      "id": "ios",
+      "name": "iOS",
+      "aliases": ["ios development", "xcode", "cocoa touch"],
+      "textUnsafeAliases": [],
+      "category": "mobile",
+      "related": ["swift"],
+      "parents": [],
+      "packages": ["\r"]
+    },
+    {
+      "id": "react-native",
+      "name": "React Native",
+      "aliases": ["expo"],
+      "textUnsafeAliases": [],
+      "category": "mobile",
+      "related": ["react", "flutter"],
+      "parents": ["react"],
+      "packages": ["react-native", "expo\r"]
+    },
+    {
+      "id": "flutter",
+      "name": "Flutter",
+      "aliases": [],
+      "textUnsafeAliases": [],
+      "category": "mobile",
+      "related": ["react-native"],
+      "parents": ["dart"],
+      "packages": ["\r"]
+    },
+    {
+      "id": "swiftui",
+      "name": "SwiftUI",
+      "aliases": ["uikit"],
+      "textUnsafeAliases": [],
+      "category": "mobile",
+      "related": ["ios"],
+      "parents": ["swift"],
+      "packages": ["\r"]
+    },
+    {
+      "id": "jetpack-compose",
+      "name": "Jetpack Compose",
+      "aliases": [],
+      "textUnsafeAliases": [],
+      "category": "mobile",
+      "related": [],
+      "parents": ["kotlin"],
+      "packages": ["\r"]
+    },
+    {
+      "id": "unity",
+      "name": "Unity",
+      "aliases": ["unity3d", "unity engine"],
+      "textUnsafeAliases": [],
+      "category": "game",
+      "related": ["csharp"],
+      "parents": [],
+      "packages": ["\r"]
+    },
+    {
+      "id": "unreal",
+      "name": "Unreal Engine",
+      "aliases": ["unreal engine", "ue5", "ue4"],
+      "textUnsafeAliases": [],
+      "category": "game",
+      "related": ["cpp"],
+      "parents": [],
+      "packages": ["\r"]
+    },
+    {
+      "id": "godot",
+      "name": "Godot",
+      "aliases": ["gdscript"],
+      "textUnsafeAliases": [],
+      "category": "game",
+      "related": [],
+      "parents": [],
+      "packages": ["\r"]
+    },
+    {
+      "id": "game-development",
+      "name": "Game Development",
+      "aliases": ["gamedev", "game dev", "game engine"],
+      "textUnsafeAliases": [],
+      "category": "game",
+      "related": ["unity", "unreal"],
+      "parents": [],
+      "packages": ["pygame\r"]
+    },
+    {
+      "id": "jest",
+      "name": "Jest",
+      "aliases": ["vitest"],
+      "textUnsafeAliases": [],
+      "category": "testing",
+      "related": [],
+      "parents": [],
+      "packages": ["jest", "vitest\r"]
+    },
+    {
+      "id": "pytest",
+      "name": "pytest",
+      "aliases": ["unittest"],
+      "textUnsafeAliases": [],
+      "category": "testing",
+      "related": [],
+      "parents": ["python"],
+      "packages": ["pytest\r"]
+    },
+    {
+      "id": "cypress",
+      "name": "Cypress",
+      "aliases": [],
+      "textUnsafeAliases": [],
+      "category": "testing",
+      "related": [],
+      "parents": ["javascript"],
+      "packages": ["cypress\r"]
+    },
+    {
+      "id": "playwright",
+      "name": "Playwright",
+      "aliases": [],
+      "textUnsafeAliases": [],
+      "category": "testing",
+      "related": [],
+      "parents": [],
+      "packages": ["playwright", "@playwright/test\r"]
+    },
+    {
+      "id": "selenium",
+      "name": "Selenium",
+      "aliases": ["webdriver"],
+      "textUnsafeAliases": [],
+      "category": "testing",
+      "related": [],
+      "parents": [],
+      "packages": ["selenium\r"]
+    },
+    {
+      "id": "junit",
+      "name": "JUnit",
+      "aliases": ["mockito"],
+      "textUnsafeAliases": [],
+      "category": "testing",
+      "related": [],
+      "parents": ["java"],
+      "packages": ["\r"]
+    },
+    {
+      "id": "testing",
+      "name": "Testing",
+      "aliases": ["unit testing", "unit tests", "tdd", "integration tests", "e2e", "end-to-end testing"],
+      "textUnsafeAliases": [],
+      "category": "testing",
+      "related": ["jest", "pytest"],
+      "parents": [],
+      "packages": ["\r"]
+    },
+    {
+      "id": "git",
+      "name": "Git",
+      "aliases": ["version control"],
+      "textUnsafeAliases": [],
+      "category": "tool",
+      "related": [],
+      "parents": [],
+      "packages": ["\r"]
+    },
+    {
+      "id": "cmake",
+      "name": "CMake",
+      "aliases": ["makefile"],
+      "textUnsafeAliases": ["make"],
+      "category": "tool",
+      "related": ["cpp", "c"],
+      "parents": [],
+      "packages": ["\r"]
+    },
+    {
+      "id": "maven",
+      "name": "Maven",
+      "aliases": [],
+      "textUnsafeAliases": [],
+      "category": "tool",
+      "related": ["gradle"],
+      "parents": ["java"],
+      "packages": ["\r"]
+    },
+    {
+      "id": "gradle",
+      "name": "Gradle",
+      "aliases": [],
+      "textUnsafeAliases": [],
+      "category": "tool",
+      "related": ["maven"],
+      "parents": [],
+      "packages": ["\r"]
+    },
+    {
+      "id": "web3",
+      "name": "Web3",
+      "aliases": ["ethereum", "blockchain", "smart contracts", "smart contract", "defi", "hardhat", "ethers"],
+      "textUnsafeAliases": [],
+      "category": "web3",
+      "related": ["solidity"],
+      "parents": [],
+      "packages": ["web3", "ethers", "hardhat\r"]
+    },
+    {
+      "id": "embedded",
+      "name": "Embedded Systems",
+      "aliases": [
+        "arduino",
+        "esp32",
+        "raspberry pi",
+        "raspberry-pi",
+        "microcontroller",
+        "stm32",
+        "firmware",
+        "iot"
+      ],
+      "textUnsafeAliases": [],
+      "category": "embedded",
+      "related": ["c", "cpp"],
+      "parents": [],
+      "packages": ["\r"]
+    },
+    {
+      "id": "dsa",
+      "name": "Data Structures & Algorithms",
+      "aliases": [
+        "leetcode",
+        "algorithms",
+        "data structures",
+        "competitive programming",
+        "data-structures",
+        "codeforces"
+      ],
+      "textUnsafeAliases": [],
+      "category": "concept",
+      "related": [],
+      "parents": [],
+      "packages": ["\r"]
+    }
+  ]
+}

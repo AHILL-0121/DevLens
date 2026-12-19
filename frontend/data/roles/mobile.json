@@ -1,0 +1,41 @@
+{
+  "id": "mobile",
+  "name": "Mobile Engineer",
+  "description": "Builds iOS, Android and cross-platform apps.",
+  "must": [
+    {
+      "skills": ["swift", "kotlin", "dart", "java", "objective-c"],
+      "weight": 3
+    },
+    {
+      "skills": ["android", "ios", "flutter", "react-native", "swiftui", "jetpack-compose"],
+      "weight": 3
+    },
+    {
+      "skill": "git",
+      "weight": 1
+    }
+  ],
+  "nice": [
+    {
+      "skills": ["firebase", "graphql", "rest-api"],
+      "weight": 1.5
+    },
+    {
+      "skill": "testing",
+      "weight": 1
+    },
+    {
+      "skill": "typescript",
+      "weight": 1
+    },
+    {
+      "skill": "ci-cd",
+      "weight": 1
+    },
+    {
+      "skill": "react",
+      "weight": 1
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "devops",
+  "name": "DevOps / Platform Engineer",
+  "description": "Automates delivery, infrastructure and operations.",
+  "must": [
+    {
+      "skill": "docker",
+      "weight": 3
+    },
+    {
+      "skill": "kubernetes",
+      "weight": 3
+    },
+    {
+      "skills": ["terraform", "ansible"],
+      "weight": 2
+    },
+    {
+      "skills": ["ci-cd", "github-actions", "jenkins"],
+      "weight": 2
+    },
+    {
+      "skill": "linux",
+      "weight": 2
+    },
+    {
+      "skills": ["shell", "python", "go"],
+      "weight": 2
+    }
+  ],
+  "nice": [
+    {
+      "skills": ["aws", "gcp", "azure"],
+      "weight": 2
+    },
+    {
+      "skill": "prometheus",
+      "weight": 1
+    },
+    {
+      "skill": "grafana",
+      "weight": 1
+    },
+    {
+      "skill": "helm",
+      "weight": 1
+    },
+    {
+      "skill": "argocd",
+      "weight": 1
+    },
+    {
+      "skill": "nginx",
+      "weight": 1
+    },
+    {
+      "skill": "git",
+      "weight": 1
+    }
+  ]
+}
