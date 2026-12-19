@@ -1,13 +1,14 @@
-// This is your Prisma schema file,
-// learn more about it in the docs: https://pris.ly/d/prisma-schema
+// DevLens schema - PostgreSQL (Neon).
+// DATABASE_URL = pooled connection (runtime), DIRECT_URL = direct connection (migrations).
 
 generator client {
   provider = "prisma-client-js"
 }
 
 datasource db {
-  provider = "sqlite"
-  url      = env("DATABASE_URL")
+  provider  = "postgresql"
+  url       = env("DATABASE_URL")
+  directUrl = env("DIRECT_URL")
 }
 
 model Account {
@@ -27,6 +28,7 @@ model Account {
   user User @relation(fields: [userId], references: [id], onDelete: Cascade)
 
   @@unique([provider, providerAccountId])
+  @@index([userId])
 }
 
 model Session {
@@ -35,21 +37,25 @@ model Session {
   userId       String
   expires      DateTime
   user         User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
 }
 
 model User {
-  id            String    @id @default(cuid())
-  name          String?
-  email         String?   @unique
-  emailVerified DateTime?
-  image         String?
-  githubUsername String? @unique
-  accounts      Account[]
-  sessions      Session[]
-  reports       Report[]
-  subscription  Subscription?
-  createdAt     DateTime  @default(now())
-  updatedAt     DateTime  @updatedAt
+  id             String    @id @default(cuid())
+  name           String?
+  email          String?   @unique
+  emailVerified  DateTime?
+  image          String?
+  // GitHub login (not display name), set from the OAuth profile.
+  githubUsername String?   @unique
+  accounts       Account[]
+  sessions       Session[]
+  reports        Report[]
+  customRoles    CustomRole[]
+  snapshots      ProfileSnapshot[]
+  createdAt      DateTime  @default(now())
+  updatedAt      DateTime  @updatedAt
 }
 
 model VerificationToken {
@@ -60,48 +66,71 @@ model VerificationToken {
   @@unique([identifier, token])
 }
 
+// A saved report is an immutable snapshot: the analysis facts and scores as they
+// were when generated, plus the versions that produced them.
 model Report {
-  id              String   @id @default(cuid())
-  userId          String
-  githubUsername  String
-  reportData      String   // JSON string of DevLensReport
-  atsScore        Int
-  atsGrade        String
-  shareToken      String?  @unique
-  isPublic        Boolean  @default(false)
-  createdAt       DateTime @default(now())
-  updatedAt       DateTime @updatedAt
+  id             String   @id @default(cuid())
+  userId         String
+  githubUsername String
+  reportData     Json // full DevLensReport snapshot
+  facts          Json? // numbered fact sheet used for grounding
+  scores         Json? // role / ATS score breakdowns
+  atsScore       Int
+  atsGrade       String
+  rubricVersion  String
+  promptVersion  String?
+  model          String?
+  shareToken     String?  @unique
+  isPublic       Boolean  @default(false)
+  note           String?
+  createdAt      DateTime @default(now())
+  updatedAt      DateTime @updatedAt
 
   user User @relation(fields: [userId], references: [id], onDelete: Cascade)
 
-  @@index([userId])
+  @@index([userId, createdAt])
   @@index([githubUsername])
 }
 
-model Subscription {
-  id            String   @id @default(cuid())
-  userId        String   @unique
-  planType      String   // "free", "pro", "enterprise"
-  status        String   // "active", "canceled", "past_due"
-  currentPeriodStart DateTime
-  currentPeriodEnd   DateTime
-  cancelAtPeriodEnd  Boolean @default(false)
-  stripeCustomerId   String?
-  stripeSubscriptionId String?
-  createdAt     DateTime @default(now())
-  updatedAt     DateTime @updatedAt
+// Fixed-window counters for the Postgres rate limiter. `key` is an HMAC of the
+// logical key (never a raw IP). Rows older than 24 h are deleted by cleanup.
+model RateLimitBucket {
+  key         String
+  windowStart DateTime
+  count       Int      @default(0)
 
-  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+  @@id([key, windowStart])
+  @@index([windowStart])
 }
 
-model Analytics {
-  id              String   @id @default(cuid())
-  eventType       String   // "profile_analyzed", "report_generated", "pdf_downloaded"
-  githubUsername  String?
-  userId          String?
-  metadata        String?  // JSON string for additional data
-  createdAt       DateTime @default(now())
+// One row per (deduplicated) analysis of a public GitHub profile. Derived from public
+// data only. Retention: 12 months. Rows tied to a user are deleted with the account.
+model ProfileSnapshot {
+  id            String   @id @default(cuid())
+  username      String // lower-cased GitHub login
+  userId        String?
+  rubricVersion String
+  total         Int
+  components    Json
+  skillsTop     Json
+  createdAt     DateTime @default(now())
 
-  @@index([eventType])
+  user User? @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([username, createdAt])
   @@index([createdAt])
+}
+
+// A user-saved target role: a list of requirements (taxonomy skill ids).
+model CustomRole {
+  id           String   @id @default(cuid())
+  userId       String
+  name         String
+  requirements Json
+  createdAt    DateTime @default(now())
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, name])
+  @@index([userId])
 }
