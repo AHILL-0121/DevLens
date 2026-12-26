@@ -1,12 +1,6 @@
 # Dependencies
 node_modules/
 /plan
-*.md
-!README.md
-!CONTRIBUTING.md
-
-!docs/
-!docs/**
 
 # Environment variables
 .env
